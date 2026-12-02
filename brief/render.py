@@ -2,7 +2,7 @@
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather
+from . import weather, stocks
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -139,16 +139,79 @@ def monthly_section(mrec, regions):
     return "".join(out)
 
 
+def price(v, fx=False):
+    if v is None:
+        return DASH
+    if fx:
+        return f"{v:,.2f}"
+    return f"{v:,.0f}" if abs(v - round(v)) < 0.05 else f"{v:,.1f}"
+
+
+def chg(diff, pct, fx=False):
+    if diff is None:
+        return f"<td>{DASH}</td>"
+    d = f"{diff:+,.2f}" if fx else (f"{diff:+,.0f}" if abs(diff - round(diff)) < 0.05 else f"{diff:+,.1f}")
+    return f'<td class="{cls_diff(diff)}">{d}<br><small>{pct:+.2f}%</small></td>'
+
+
+def md(iso):
+    return f"{int(iso[5:7])}/{int(iso[8:10])}" if iso else DASH
+
+
+def market_section(drec):
+    if not drec:
+        return ""
+    out = ['<section><h2>株価・為替（毎朝）</h2><table>',
+           '<tr><th class="l">銘柄</th><th>終値・現在値</th><th>前日比</th><th>先週同曜日比</th></tr>']
+    for r in drec["daily"]:
+        out.append(f'<tr><td class="l pt">{escape(r["name"])}<small>{r["code"]}・{md(r["date"])}終値</small></td>'
+                   f'<td>{price(r["close"])}</td>{chg(r["diff"], r["pct"])}{chg(r.get("week_diff"), r.get("week_pct"))}</tr>')
+    fx = drec.get("fx")
+    if fx:
+        out.append(f'<tr><td class="l pt">円ドル<small>{short_time(fx["price_time"])}時点</small></td>'
+                   f'<td>{price(fx["price"], True)}</td>{chg(fx["diff"], fx["pct"], True)}'
+                   f'{chg(fx["week_diff"], fx["week_pct"], True)}</tr>')
+    else:
+        out.append(f'<tr><td class="l pt">円ドル</td><td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+    note = ""
+    if fx:
+        note = (f'円ドルの前日比は{md(fx["prev_date"])}終値、先週同曜日比は'
+                f'{md(fx["week_date"]) if fx["week_date"] else DASH}終値との比較（日付は世界標準時）。<br>')
+    out.append(f'</table><div class="src">{note}株価の前日比は前営業日、先週同曜日比は7日前の終値との比較（休場なら「{DASH}」）。'
+               f'<br>出所：{stocks.SRC}／取得 {short_time(drec["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
+def weekly_stock_section(wrec):
+    if not wrec:
+        return ""
+    out = [f'<section><h2>株価 週次（{md(wrec["week_ending"])}週・前週比）</h2><table>',
+           '<tr><th class="l">銘柄</th><th>週末終値</th><th>前週比</th></tr>']
+    for g in wrec["groups"]:
+        rows = [r for r in wrec["rows"] if r["group"] == g]
+        rows.sort(key=lambda r: (r["pct"] is None, -(r["pct"] or 0)))
+        out.append(f'<tr class="reg"><td colspan="3">{escape(g)}</td></tr>')
+        for r in rows:
+            note = f'<small>※{escape(r["note"])}</small>' if r.get("note") else ""
+            out.append(f'<tr><td class="l pt" style="white-space:normal">{escape(r["name"])}<small>{r["code"]}・{md(r["date"])}</small>{note}</td>'
+                       f'<td>{price(r["close"])}</td>{chg(r["diff"], r["pct"])}</tr>')
+    out.append(f'</table><div class="src">業種ごとに前週比の大きい順。前週比は前の週の最終取引日の終値との比較。'
+               f'<br>出所：{wrec["src"]}／取得 {short_time(wrec["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
 def build():
     cfg = weather.load_points()
     rec, mrec = weather.latest()
+    srec, wrec = stocks.latest()
     now = now_jst()
-    errs = (rec or {}).get("errors") or []
+    errs = ((rec or {}).get("errors") or []) + ((srec or {}).get("errors") or [])
     err_html = ""
     if errs:
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
     body = (weather_section(rec, cfg["regions"]) + weekly_section(rec, cfg["regions"])
+            + market_section(srec) + weekly_stock_section(wrec)
             + monthly_section(mrec, cfg["regions"]) + err_html)
     date = rec["date"] if rec else now.date().isoformat()
     html = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8">
