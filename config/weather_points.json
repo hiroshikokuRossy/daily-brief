@@ -1,0 +1,18 @@
+{
+  "_note": "産地と気象庁の代表地点。office=府県予報区コード / area=天気の一次細分区域コード / temp_point=気温の代表地点名 / etrn=過去データの地点(kind s=気象台, a=アメダス)",
+  "regions": ["北海道", "東北", "関東", "北陸", "東海", "近畿", "中国", "四国", "九州"],
+  "points": [
+    {"region": "北海道", "sanchi": "三笠",   "point": "札幌",     "office": "016000", "area": "016010", "temp_point": "札幌",     "etrn": {"kind": "s", "prec": "14", "block": "47412"}},
+    {"region": "東北",   "sanchi": "花巻",   "point": "盛岡",     "office": "030000", "area": "030010", "temp_point": "盛岡",     "etrn": {"kind": "s", "prec": "33", "block": "47584"}},
+    {"region": "関東",   "sanchi": "宇都宮", "point": "宇都宮",   "office": "090000", "area": "090010", "temp_point": "宇都宮",   "etrn": {"kind": "s", "prec": "41", "block": "47615"}},
+    {"region": "関東",   "sanchi": "久喜",   "point": "さいたま", "office": "110000", "area": "110010", "temp_point": "さいたま", "etrn": {"kind": "a", "prec": "43", "block": "0363"}},
+    {"region": "関東",   "sanchi": "柏",     "point": "千葉",     "office": "120000", "area": "120010", "temp_point": "千葉",     "etrn": {"kind": "s", "prec": "45", "block": "47682"}},
+    {"region": "北陸",   "sanchi": "かほく", "point": "金沢",     "office": "170000", "area": "170010", "temp_point": "金沢",     "etrn": {"kind": "s", "prec": "56", "block": "47605"}},
+    {"region": "東海",   "sanchi": "いなべ", "point": "津",       "office": "240000", "area": "240010", "temp_point": "津",       "etrn": {"kind": "s", "prec": "53", "block": "47651"}},
+    {"region": "近畿",   "sanchi": "三木",   "point": "神戸",     "office": "280000", "area": "280010", "temp_point": "神戸",     "etrn": {"kind": "s", "prec": "63", "block": "47770"}},
+    {"region": "中国",   "sanchi": "安来",   "point": "松江",     "office": "320000", "area": "320010", "temp_point": "松江",     "etrn": {"kind": "s", "prec": "68", "block": "47741"}},
+    {"region": "中国",   "sanchi": "世羅",   "point": "広島",     "office": "340000", "area": "340010", "temp_point": "広島",     "etrn": {"kind": "s", "prec": "67", "block": "47765"}},
+    {"region": "四国",   "sanchi": "あわ",   "point": "徳島",     "office": "360000", "area": "360010", "temp_point": "徳島",     "etrn": {"kind": "s", "prec": "71", "block": "47895"}},
+    {"region": "九州",   "sanchi": "九重",   "point": "大分",     "office": "440000", "area": "440010", "temp_point": "大分",     "etrn": {"kind": "s", "prec": "83", "block": "47815"}}
+  ]
+}

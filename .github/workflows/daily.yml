@@ -1,0 +1,35 @@
+name: 日次ブリーフ
+
+on:
+  schedule:
+    # 毎朝 5:40（日本時間）。気象庁の5時発表を取得するため。GitHub側で数分〜数十分遅れることがある
+    - cron: "40 20 * * *"
+  workflow_dispatch: {}   # 手動実行ボタン
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: データ取得・履歴追記・画面作成
+        env:
+          TZ: Asia/Tokyo
+        run: python run_daily.py
+      - name: 履歴と画面を保存
+        run: |
+          git config user.name "daily-brief-bot"
+          git config user.email "daily-brief-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "日次ブリーフ $(TZ=Asia/Tokyo date +%F)"
+          git push
