@@ -5,7 +5,8 @@
   全国の消費者物価指数         : 総務省統計局 CSV（2025年基準）
   LPガス（千葉県・全国）        : 石油情報センター LPガス価格 確報（偶数月調査）
   農業生産資材価格指数          : 農林水産省 農業物価統計（e-Stat Excel）
-  軽油・A重油                   : 資源エネルギー庁の公表サイトが海外からの接続を拒否するため取得不可（「－」）
+  軽油・A重油                   : 日本銀行「企業物価指数」（国内企業物価指数・全国の品目指数）
+                                  ※千葉の価格は資源エネルギー庁の公表サイトが海外からの接続を拒否するため取得不可
 履歴
   data/history/econ_monthly.jsonl
 """
@@ -25,6 +26,11 @@ SRC_CHIBA = "千葉県統計課「千葉市消費者物価指数」（総務省 
 SRC_CPI = "総務省統計局 消費者物価指数（2025年基準）"
 SRC_LP = "石油情報センター LPガス価格（確報・偶数月調査）"
 SRC_MAFF = "農林水産省 農業物価統計（農業生産資材価格指数）"
+SRC_BOJ = "日本銀行「企業物価指数」（国内企業物価指数）"
+BOJ_API = "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&code={codes}&startDate={start}"
+BOJ_META = "https://www.stat-search.boj.or.jp/api/v1/getMetadata?format=json&lang=jp&db=PR01"
+# 2020年基準の国内企業物価指数（基準改定で系列が変わったら、メタデータから探し直す）
+BOJ_FUEL = {"軽油": "PRCG20_2200650005", "A重油": "PRCG20_2200650006"}
 
 PRICE_ITEMS = ["電気代", "プロパンガス", "ガソリン", "灯油"]
 CPI_ITEMS = ["総合", "生鮮食品", "生鮮野菜", "エネルギー", "電気代", "ガス代"]
@@ -43,7 +49,7 @@ def _num(v):
 
 
 def _pct(a, b):
-    return round((a / b - 1) * 100, 1) if a is not None and b not in (None, 0) else None
+    return round((a / b - 1) * 100, 1) + 0.0 if a is not None and b not in (None, 0) else None
 
 
 def _ym(y, m):
@@ -202,6 +208,52 @@ def _maff_parse(wb):
     return res
 
 
+# ---------------------------------------------------------------- 軽油・A重油（日本銀行）
+def _boj_find_codes():
+    """最新基準の国内企業物価指数から軽油・A重油の系列コードを探す"""
+    import json
+    meta = json.loads(fetch(BOJ_META, timeout=120))["RESULTSET"]
+    best = {}
+    for r in meta:
+        cat = r.get("CATEGORY_J", "")
+        if "国内企業物価指数" not in cat or "消費税を除く" in cat:
+            continue
+        name = _norm(r.get("NAME_OF_TIME_SERIES_J", "")).replace("Ａ", "A").split("/")[-1].strip("_")
+        if name in BOJ_FUEL and r.get("END_OF_THE_TIME_SERIES"):
+            if name not in best or r["END_OF_THE_TIME_SERIES"] > best[name][1]:
+                best[name] = (r["SERIES_CODE"], r["END_OF_THE_TIME_SERIES"])
+    return {k: v[0] for k, v in best.items()}
+
+
+def boj_fuel(today):
+    import json
+    start = f"{today.year - 2}01"
+    codes = dict(BOJ_FUEL)
+    j = json.loads(fetch(BOJ_API.format(codes=",".join(codes.values()), start=start)))
+    res = {r["SERIES_CODE"]: r for r in j.get("RESULTSET", [])}
+    # 系列が止まっている（基準改定など）場合はメタデータから探し直す
+    stale = [r for r in res.values() if r["VALUES"]["SURVEY_DATES"] and
+             str(r["VALUES"]["SURVEY_DATES"][-1]) < "%d%02d" % _shift(today.year, today.month, -4)]
+    if not res or stale:
+        codes = _boj_find_codes()
+        j = json.loads(fetch(BOJ_API.format(codes=",".join(codes.values()), start=start)))
+        res = {r["SERIES_CODE"]: r for r in j.get("RESULTSET", [])}
+    out = []
+    for name, code in codes.items():
+        r = res.get(code)
+        if not r:
+            out.append({"name": name, "code": code, "month": None, "index": None, "mom": None, "yoy": None})
+            continue
+        vals = {str(d): _num(v) for d, v in zip(r["VALUES"]["SURVEY_DATES"], r["VALUES"]["VALUES"]) if _num(v) is not None}
+        last = max(vals)
+        y, m = int(last[:4]), int(last[4:])
+        cur = vals[last]
+        out.append({"name": name, "code": code, "month": _ym(y, m), "index": cur,
+                    "mom": _pct(cur, vals.get("%d%02d" % _shift(y, m, -1))),
+                    "yoy": _pct(cur, vals.get(f"{y - 1}{m:02d}"))})
+    return {"items": out, "src": SRC_BOJ, "url": BOJ_API.format(codes=",".join(codes.values()), start=start)}
+
+
 # ---------------------------------------------------------------- 実行
 def run():
     now = now_jst()
@@ -278,10 +330,11 @@ def run():
         errors.append(f"農業生産資材価格指数: {e}")
         rec["materials"] = None
 
-    rec["unavailable"] = [
-        {"name": "軽油（千葉・全国）", "reason": "資源エネルギー庁 石油製品価格調査の公表サイトが海外からの接続を拒否"},
-        {"name": "A重油（千葉・全国）", "reason": "同上（2012年4月以降のデータは同サイトのみ）"},
-    ]
+    try:
+        rec["fuel"] = boj_fuel(now.date())
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"軽油・A重油（日本銀行）: {e}")
+        rec["fuel"] = None
     append_jsonl("econ_monthly.jsonl", rec)
     return rec
 

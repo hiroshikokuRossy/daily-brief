@@ -240,18 +240,20 @@ def econ_section(e):
                    if d is not None else f"<td>{DASH}</td>")
         out.append(f'<tr><td class="l pt">LPガス<small>千葉県 月10㎥<br>{ym_ja(lp["month"])}</small></td>'
                    f'<td>{price(lp["chiba"])}円</td>{two_pct(lp["mom"], lp["yoy"])}{natcell}</tr>')
-    for u in e.get("unavailable", []):
-        out.append(f'<tr><td class="l pt">{escape(u["name"].split("（")[0])}<small>取得不可※</small></td>'
-                   f'<td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+    fuel = (e.get("fuel") or {}).get("items") or [{"name": "軽油"}, {"name": "A重油"}]
+    for f in fuel:
+        idx = f"<small>卸値指数</small><br>{f['index']:.1f}" if f.get("index") is not None else DASH
+        out.append(f'<tr><td class="l pt">{escape(f["name"])}<small>全国 卸値の指数※<br>{ym_ja(f.get("month"))}</small></td>'
+                   f'<td>{DASH}</td>{two_pct(f.get("mom"), f.get("yoy"))}<td>{idx}</td></tr>')
     for n in ("ガソリン", "灯油"):
         p = pr.get(n)
         if p:
             out.append(f'<tr><td class="l pt">{n}（参考）<small>千葉市 {escape(p["unit"])}<br>{ym_ja(ch["month"])}</small></td>'
                        f'<td>{price(p["price"])}円</td>{two_pct(p["mom"], p["yoy"])}<td>{DASH}</td></tr>')
-    srcs = [x["src"] for x in (ch, lp) if x]
+    srcs = [x["src"] for x in (ch, lp, e.get("fuel")) if x]
     out.append('</table><div class="src">電気・ガソリン・灯油は千葉市の小売価格（全国平均の価格は公表されていないため、'
                '電気は消費者物価指数「電気代」の全国の前年同月比を表示）。LPガスは偶数月調査のため前月比は2か月前との比較。'
-               '<br>※軽油・A重油：公表元（資源エネルギー庁）のサイトが海外からの接続を拒否するため取得できない。'
+               '<br>※軽油・A重油：日本銀行の企業物価指数（全国・2020年＝100）の変化率。千葉の価格は、公表元の資源エネルギー庁のサイトが海外からの接続を拒否するため取得できない。'
                f'<br>出所：{escape("／".join(srcs)) or DASH}／取得 {short_time(e["fetched_at"])}</div></section>')
 
     # 消費者物価指数
