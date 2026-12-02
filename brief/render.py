@@ -2,7 +2,7 @@
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks
+from . import weather, stocks, econ
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -200,19 +200,106 @@ def weekly_stock_section(wrec):
     return "".join(out)
 
 
+def ym_ja(ym):
+    return f"{int(ym[:4])}年{int(ym[5:7])}月" if ym else DASH
+
+
+def pct_cell(v, small=None):
+    if v is None:
+        return f"<td>{DASH}</td>"
+    sm = f"<br><small>{small}</small>" if small else ""
+    return f'<td class="{cls_diff(v)}">{v:+.1f}%{sm}</td>'
+
+
+def two_pct(a, b):
+    """上段・下段に2つの変化率を並べるセル"""
+    def one(v):
+        return DASH if v is None else f'<span class="{cls_diff(v)}">{v:+.1f}%</span>'
+    return f"<td>{one(a)}<br>{one(b)}</td>"
+
+
+def econ_section(e):
+    if not e:
+        return ""
+    out = []
+    ch, lp, nat_s = e.get("chiba"), e.get("lpgas"), e.get("national_same_month")
+    # エネルギー価格
+    out.append('<section><h2>エネルギー価格（千葉・毎月1日）</h2><table>'
+               '<tr><th class="l">品目</th><th>千葉</th><th>前月比<br>前年比</th><th>全国</th></tr>')
+    pr = {p["name"]: p for p in (ch or {}).get("prices", [])}
+    el = pr.get("電気代")
+    if el:
+        nat_e = ((nat_s or {}).get("values") or {}).get("電気代", {})
+        natcell = (f'<td><small>物価指数<br>前年比</small><br>{DASH if nat_e.get("yoy") is None else f"{nat_e['yoy']:+.1f}%"}</td>'
+                   if nat_e else f"<td>{DASH}</td>")
+        out.append(f'<tr><td class="l pt">電気<small>千葉市 {escape(el["unit"].replace("1か月･", "月"))}<br>{ym_ja(ch["month"])}</small></td>'
+                   f'<td>{price(el["price"])}円</td>{two_pct(el["mom"], el["yoy"])}{natcell}</tr>')
+    if lp:
+        d = lp.get("diff_national")
+        natcell = (f'<td>{price(lp["national"])}円<br><small class="{cls_diff(d)}">差{d:+,}円</small></td>'
+                   if d is not None else f"<td>{DASH}</td>")
+        out.append(f'<tr><td class="l pt">LPガス<small>千葉県 月10㎥<br>{ym_ja(lp["month"])}</small></td>'
+                   f'<td>{price(lp["chiba"])}円</td>{two_pct(lp["mom"], lp["yoy"])}{natcell}</tr>')
+    for u in e.get("unavailable", []):
+        out.append(f'<tr><td class="l pt">{escape(u["name"].split("（")[0])}<small>取得不可※</small></td>'
+                   f'<td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+    for n in ("ガソリン", "灯油"):
+        p = pr.get(n)
+        if p:
+            out.append(f'<tr><td class="l pt">{n}（参考）<small>千葉市 {escape(p["unit"])}<br>{ym_ja(ch["month"])}</small></td>'
+                       f'<td>{price(p["price"])}円</td>{two_pct(p["mom"], p["yoy"])}<td>{DASH}</td></tr>')
+    srcs = [x["src"] for x in (ch, lp) if x]
+    out.append('</table><div class="src">電気・ガソリン・灯油は千葉市の小売価格（全国平均の価格は公表されていないため、'
+               '電気は消費者物価指数「電気代」の全国の前年同月比を表示）。LPガスは偶数月調査のため前月比は2か月前との比較。'
+               '<br>※軽油・A重油：公表元（資源エネルギー庁）のサイトが海外からの接続を拒否するため取得できない。'
+               f'<br>出所：{escape("／".join(srcs)) or DASH}／取得 {short_time(e["fetched_at"])}</div></section>')
+
+    # 消費者物価指数
+    nat = e.get("national")
+    if ch or nat:
+        cm = ch["month"] if ch else None
+        out.append('<section><h2>消費者物価指数</h2><table>'
+                   f'<tr><th class="l">区分</th><th>千葉市<br><small>{ym_ja(cm)}</small></th>'
+                   f'<th>全国<br><small>{ym_ja(cm)}</small></th><th>全国 最新<br><small>{ym_ja(nat["month"]) if nat else DASH}</small></th></tr>')
+        for k in econ.CPI_ITEMS:
+            c = ((ch or {}).get("index") or {}).get(k, {})
+            a = ((nat_s or {}).get("values") or {}).get(k, {})
+            b = ((nat or {}).get("values") or {}).get(k, {})
+            out.append(f'<tr><td class="l pt">{k}</td>{two_pct(c.get("yoy"), c.get("mom"))}'
+                       f'{two_pct(a.get("yoy"), a.get("mom"))}{two_pct(b.get("yoy"), b.get("mom"))}</tr>')
+        out.append('</table><div class="src">上段＝前年同月比、下段＝前月比。千葉市は県の公表値。全国は2025年基準の指数から計算（公表値と0.1ポイント程度ずれることがある）。'
+                   f'<br>出所：{escape((ch or {}).get("src", ""))}／{escape((nat or {}).get("src", ""))}'
+                   f'／取得 {short_time(e["fetched_at"])}</div></section>')
+
+    # 農業生産資材
+    mt = e.get("materials")
+    if mt:
+        out.append(f'<section><h2>農業生産資材価格指数（{ym_ja(mt["month"])}・{escape(mt["status"])}）</h2><table>'
+                   '<tr><th class="l">区分</th><th>指数</th><th>前月比</th><th>前年<br>同月比</th></tr>')
+        for it in mt["items"]:
+            out.append(f'<tr><td class="l pt">{escape(it["name"])}</td><td>{fmt(it["index"])}</td>'
+                       f'{pct_cell(it["mom"])}{pct_cell(it["yoy"])}</tr>')
+        out.append(f'</table><div class="src">全国・2020年＝100。概数は後日確定値に改訂される。'
+                   f'<br>出所：{escape(mt["src"])}／取得 {short_time(e["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
 def build():
     cfg = weather.load_points()
     rec, mrec = weather.latest()
     srec, wrec = stocks.latest()
+    erec = econ.latest()
     now = now_jst()
     errs = ((rec or {}).get("errors") or []) + ((srec or {}).get("errors") or [])
+    if erec and erec.get("run_date") == (rec or {}).get("date"):
+        errs += erec.get("errors") or []
     err_html = ""
     if errs:
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
     body = (weather_section(rec, cfg["regions"]) + weekly_section(rec, cfg["regions"])
             + market_section(srec) + weekly_stock_section(wrec)
-            + monthly_section(mrec, cfg["regions"]) + err_html)
+            + monthly_section(mrec, cfg["regions"]) + econ_section(erec) + err_html)
     date = rec["date"] if rec else now.date().isoformat()
     html = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
