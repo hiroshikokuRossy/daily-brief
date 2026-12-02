@@ -4,6 +4,7 @@
   作況 : 農林水産省「野菜の生育状況及び価格見通し」（毎月末ごろ発表のプレスリリース）
   米   : 農林水産省「スーパーでの販売数量・価格の推移（POSデータ・全国・週次）」PDF
   TTF  : Yahoo Finance（TTF=F、ユーロ/MWh）
+  米国の作物生育状況 : USDA NASS「Crop Progress」週報（4〜11月の毎週月曜発表。12〜3月は休刊）
 履歴
   data/history/weekly.jsonl
 """
@@ -20,6 +21,16 @@ RICE_PDF = "https://www.maff.go.jp/j/nousan/kokumotu/ksppos.pdf"
 SRC_CROP = "農林水産省「野菜の生育状況及び価格見通し」"
 SRC_RICE = "農林水産省「スーパーでの販売数量・価格の推移」（KSP-SP POSデータ）"
 SRC_TTF = "Yahoo Finance（Dutch TTF Natural Gas）"
+SRC_USDA = "USDA NASS「Crop Progress」"
+USDA_LIST = "https://esmis.nal.usda.gov/publication/crop-progress"
+
+CROP_JA = {"Corn": "トウモロコシ", "Soybeans": "大豆", "Winter Wheat": "冬小麦", "Spring Wheat": "春小麦",
+           "Cotton": "綿花", "Sorghum": "ソルガム", "Rice": "米", "Peanuts": "落花生", "Sunflowers": "ひまわり",
+           "Oats": "えん麦", "Barley": "大麦", "Sugarbeets": "てん菜", "Durum Wheat": "デュラム小麦"}
+STAGE_JA = {"Planted": "作付", "Emerged": "出芽", "Harvested": "収穫", "Silking": "絹糸抽出", "Dough": "糊熟",
+            "Dented": "黄熟", "Mature": "成熟", "Blooming": "開花", "Setting Pods": "着莢",
+            "Dropping Leaves": "落葉", "Headed": "出穂", "Jointed": "節間伸長", "Squaring": "つぼみ",
+            "Setting Bolls": "結実", "Bolls Opening": "開絮", "Coloring": "着色", "Pegging": "子房柄伸長"}
 
 # 依頼品目 → 発表資料での品目名（ミニトマトは対象外）
 CROP_ITEMS = [("じゃがいも", "ばれいしょ"), ("たまねぎ", "たまねぎ"), ("にんじん", "にんじん"),
@@ -103,6 +114,64 @@ def ttf(today):
             "unit": "ユーロ/MWh", "src": SRC_TTF, "url": url}
 
 
+# ---------------------------------------------------------------- USDA Crop Progress
+def _usda_num(x):
+    x = x.strip()
+    return 0 if x == "-" else (int(x) if x.isdigit() else None)
+
+
+def parse_crop_progress(txt):
+    """作物ごとの作柄（良＋優の割合）と作業進捗（全米計）を取り出す"""
+    rel = re.search(r"Released (\w+ \d+, \d{4})", txt)
+    released = dt.datetime.strptime(rel.group(1), "%B %d, %Y").date().isoformat() if rel else None
+    out = []
+    blocks = re.split(r"\n(?=[A-Z][A-Za-z ]+ - Selected States)", txt)
+    for b in blocks:
+        head = b.split("\n", 1)[0]
+        mc = re.match(r"(.+?) Condition - Selected States", head)
+        m = mc or re.match(r"(.+?) ([A-Z][A-Za-z ]+?) - Selected States", head)
+        if not m:
+            continue
+        name = m.group(1).strip()
+        kind = "Condition" if mc else m.group(2).strip()
+        if kind == "Condition":
+            crop = name
+            if crop not in CROP_JA:
+                continue
+            def row(label):
+                r = re.search(rf"^{label}[ .]*:(.*)$", b, re.M)
+                v = [_usda_num(x) for x in r.group(1).split()] if r else []
+                return (v[3] + v[4]) if len(v) == 5 and None not in v else None
+            cur = row(r"\d+ States")
+            out.append({"crop": crop, "crop_ja": CROP_JA[crop], "type": "condition", "label": "作柄 良以上",
+                        "value": cur, "prev_week": row("Previous week"), "prev_year": row("Previous year")})
+        else:
+            # 例：「Corn Harvested」→ 作物＝Corn、段階＝Harvested
+            crop = next((c for c in sorted(CROP_JA, key=len, reverse=True) if f"{name} {kind}".startswith(c + " ")), None)
+            if not crop:
+                continue
+            stage = f"{name} {kind}"[len(crop) + 1:]
+            r = re.search(r"^\d+ States[ .]*:(.*)$", b, re.M)
+            v = [_usda_num(x) for x in r.group(1).split()] if r else []
+            if len(v) == 4:
+                out.append({"crop": crop, "crop_ja": CROP_JA[crop], "type": "progress",
+                            "label": STAGE_JA.get(stage, stage) + "進捗", "value": v[2], "prev_week": v[1],
+                            "prev_year": v[0], "avg5": v[3]})
+    return released, out
+
+
+def usda():
+    page = fetch(USDA_LIST).decode("utf-8", errors="replace")
+    m = re.search(r'href="([^"]+/prog\d+\.txt)"', page)
+    if not m:
+        raise RuntimeError("Crop Progress の最新号が見つかりません")
+    url = "https://esmis.nal.usda.gov" + m.group(1) if m.group(1).startswith("/") else m.group(1)
+    txt = fetch(url).decode("utf-8", errors="replace")
+    released, items = parse_crop_progress(txt)
+    last = "last weekly Crop Progress report" in txt
+    return {"released": released, "items": items, "season_end": last, "src": SRC_USDA, "url": url}
+
+
 # ---------------------------------------------------------------- 実行
 def run(today=None):
     now = now_jst()
@@ -130,7 +199,7 @@ def run(today=None):
         errors.append(f"作況: {e}")
         rec["crop"] = None
 
-    for key, fn in (("rice", rice), ("ttf", lambda: ttf(today))):
+    for key, fn in (("rice", rice), ("ttf", lambda: ttf(today)), ("usda", usda)):
         try:
             rec[key] = fn()
         except Exception as e:  # noqa: BLE001

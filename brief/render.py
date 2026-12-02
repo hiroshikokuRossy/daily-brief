@@ -322,8 +322,28 @@ def weekly_items_section(w):
     else:
         out.append(f'<tr><td class="l pt">欧州天然ガス TTF</td><td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
     srcs = [x["src"] + (f'（{md(x["published"])}公表）' if x.get("published") else "") for x in (r, t) if x]
+    usda_html = usda_section(w.get("usda"), w["fetched_at"])
     out.append(f'</table><div class="src">米は全国約1,000店舗のPOSデータ（税込）。TTFは期近の先物。'
                f'<br>出所：{escape("／".join(srcs)) or DASH}／取得 {short_time(w["fetched_at"])}</div></section>')
+    out.append(usda_html)
+    return "".join(out)
+
+
+def usda_section(u, fetched_at):
+    if not u:
+        return ""
+    out = [f'<section><h2>米国の作物生育状況（{md(u["released"])}発表）</h2><table>'
+           '<tr><th class="l">作物</th><th>今週</th><th>前週</th><th>前年</th><th>5年<br>平均</th></tr>']
+    for it in u["items"]:
+        def pc(v):
+            return DASH if v is None else f"{v}%"
+        d = (it["value"] - it["prev_week"]) if it["value"] is not None and it["prev_week"] is not None else None
+        out.append(f'<tr><td class="l pt">{escape(it["crop_ja"])}<small>{escape(it["label"])}</small></td>'
+                   f'<td class="{cls_diff(d) if it["type"] == "condition" else ""}">{pc(it["value"])}</td>'
+                   f'<td>{pc(it["prev_week"])}</td><td>{pc(it["prev_year"])}</td><td>{pc(it.get("avg5"))}</td></tr>')
+    note = "今シーズン最後の週報。次の週報は4月上旬から（12〜3月は休刊）。<br>" if u.get("season_end") else ""
+    out.append(f'</table><div class="src">{note}全米の主要州の合計。作柄 良以上＝Good＋Excellentの割合、進捗＝作業が済んだ面積の割合。'
+               f'<br>出所：{escape(u["src"])}／取得 {short_time(fetched_at)}</div></section>')
     return "".join(out)
 
 
