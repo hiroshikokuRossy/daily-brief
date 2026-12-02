@@ -2,7 +2,7 @@
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks, econ
+from . import weather, stocks, econ, weekly
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -147,11 +147,11 @@ def price(v, fx=False):
     return f"{v:,.0f}" if abs(v - round(v)) < 0.05 else f"{v:,.1f}"
 
 
-def chg(diff, pct, fx=False):
+def chg(diff, pct, fx=False, pd=2):
     if diff is None:
         return f"<td>{DASH}</td>"
     d = f"{diff:+,.2f}" if fx else (f"{diff:+,.0f}" if abs(diff - round(diff)) < 0.05 else f"{diff:+,.1f}")
-    return f'<td class="{cls_diff(diff)}">{d}<br><small>{pct:+.2f}%</small></td>'
+    return f'<td class="{cls_diff(diff)}">{d}<br><small>{pct:+.{pd}f}%</small></td>'
 
 
 def md(iso):
@@ -284,11 +284,55 @@ def econ_section(e):
     return "".join(out)
 
 
+def weekly_items_section(w):
+    if not w:
+        return ""
+    out = []
+    c = w.get("crop")
+    if c:
+        out.append(f'<section><h2>産地の作況（{escape(c["month"] or "")}の見通し）</h2><table>'
+                   '<tr><th class="l">品目</th><th class="l">主産地（入荷シェア）</th><th>価格<br><small>平年比</small></th></tr>')
+        for it in c["items"]:
+            pv = it.get("price") or DASH
+            cl = "up" if "上回" in pv else ("down" if "下回" in pv else "")
+            short = (pv.replace("やや平年を上回って推移", "やや高い").replace("平年を上回って推移", "高い")
+                     .replace("やや平年を下回って推移", "やや安い").replace("平年を下回って推移", "安い")
+                     .replace("平年並みで推移", "平年並み"))
+            areas = escape((it.get("areas") or DASH).replace("・", " "))
+            out.append(f'<tr><td class="l pt">{escape(it["name"])}</td><td class="l" style="white-space:normal"><small>{areas}</small></td>'
+                       f'<td class="{cl}">{escape(short)}</td></tr>')
+        out.append('</table><details><summary>生育・入荷の見通し（本文）</summary><table>')
+        for it in c["items"]:
+            out.append(f'<tr><td class="l pt">{escape(it["name"])}</td><td class="l" style="white-space:normal"><small>'
+                       f'{escape(it.get("outlook") or DASH)}</small></td></tr>')
+        out.append(f'</table></details><div class="src">東京都中央卸売市場向けの主産地等への聞き取り（月1回、月末ごろ発表）。'
+                   f'ミニトマトは対象外のため「{DASH}」。じゃがいも＝ばれいしょ、長ネギ＝ねぎ。<br>'
+                   f'出所：{escape(c["src"])}（{md(c["published"])}発表）／取得 {short_time(w["fetched_at"])}</div></section>')
+    r, t = w.get("rice"), w.get("ttf")
+    out.append('<section><h2>米・天然ガス（毎週）</h2><table>'
+               '<tr><th class="l">項目</th><th>価格</th><th>前週比</th><th>前年比</th></tr>')
+    if r and r.get("price") is not None:
+        out.append(f'<tr><td class="l pt">米（スーパー）<small>5kg平均・{escape(r["week_label"])}の週</small></td>'
+                   f'<td>{price(r["price"])}円</td>{chg(r["wow"], r["wow_pct"], pd=1)}{chg(r["yoy"], r["yoy_pct"], pd=1)}</tr>')
+    else:
+        out.append(f'<tr><td class="l pt">米（スーパー）</td><td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+    if t and t.get("close") is not None:
+        out.append(f'<tr><td class="l pt">欧州天然ガス TTF<small>{escape(t["unit"])}・{md(t["date"])}終値</small></td>'
+                   f'<td>{t["close"]:.2f}</td>{chg(t["diff"], t["pct"], True, pd=1)}<td>{DASH}</td></tr>')
+    else:
+        out.append(f'<tr><td class="l pt">欧州天然ガス TTF</td><td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+    srcs = [x["src"] + (f'（{md(x["published"])}公表）' if x.get("published") else "") for x in (r, t) if x]
+    out.append(f'</table><div class="src">米は全国約1,000店舗のPOSデータ（税込）。TTFは期近の先物。'
+               f'<br>出所：{escape("／".join(srcs)) or DASH}／取得 {short_time(w["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
 def build():
     cfg = weather.load_points()
     rec, mrec = weather.latest()
     srec, wrec = stocks.latest()
     erec = econ.latest()
+    wkrec = weekly.latest()
     now = now_jst()
     errs = ((rec or {}).get("errors") or []) + ((srec or {}).get("errors") or [])
     if erec and erec.get("run_date") == (rec or {}).get("date"):
@@ -298,7 +342,7 @@ def build():
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
     body = (weather_section(rec, cfg["regions"]) + weekly_section(rec, cfg["regions"])
-            + market_section(srec) + weekly_stock_section(wrec)
+            + market_section(srec) + weekly_stock_section(wrec) + weekly_items_section(wkrec)
             + monthly_section(mrec, cfg["regions"]) + econ_section(erec) + err_html)
     date = rec["date"] if rec else now.date().isoformat()
     html = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8">
