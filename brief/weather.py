@@ -273,13 +273,23 @@ def fetch_month_obs(etrn, year, month):
     return out, url
 
 
-def update_obs(points, months, fetched_at, errors):
+def _month_complete(st, y, m, today):
+    """2か月以上前の月で、全日の最高・最低がそろっていれば取得し直さない（前月・当月は速報値の更新があるため毎回取得）"""
+    if y * 12 + m >= today.year * 12 + today.month - 1:
+        return False
+    n = calendar.monthrange(y, m)[1]
+    return all((st.get(dt.date(y, m, d).isoformat()) or {}).get("max") is not None for d in range(1, n + 1))
+
+
+def update_obs(points, months, fetched_at, errors, today=None):
     """必要な月の実績を取得して weather_obs.json に保存（同じ日は上書き＝速報値の更新を反映）"""
     obs = load_json("weather_obs.json", {})
     for pt in points:
         key = pt["point"]
         st = obs.setdefault(key, {})
         for (y, m) in months:
+            if today and _month_complete(st, y, m, today):
+                continue
             try:
                 data, url = fetch_month_obs(pt["etrn"], y, m)
                 for d, rec in data.items():
@@ -367,7 +377,13 @@ def run(today: dt.date | None = None, monthly: bool | None = None):
     monthly = (today.day == 1) if monthly is None else monthly
     if monthly:
         need |= {(py, pm), (py - 1, pm)}
-    obs = update_obs(points, sorted(need), fetched_at, errors)
+    # グラフ用：直近13週と、前年の同じ13週
+    for back in (0, 364):
+        d = today - dt.timedelta(days=back)
+        for k in range(0, 13 * 7 + 1, 7):
+            x = d - dt.timedelta(days=k)
+            need.add((x.year, x.month))
+    obs = update_obs(points, sorted(need), fetched_at, errors, today)
 
     rows = []
     for pt in points:

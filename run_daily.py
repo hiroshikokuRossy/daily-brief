@@ -6,7 +6,8 @@
          python run_daily.py --render   （取得せず画面だけ作り直す）
 """
 import sys
-from brief import weather, stocks, econ, weekly, market, render
+from brief import weather, stocks, econ, weekly, market, charts, render
+from brief.common import HISTORY
 from brief.common import now_jst
 
 if __name__ == "__main__":
@@ -21,6 +22,9 @@ if __name__ == "__main__":
         print(f"天気: {len(rec['points'])}地点, エラー {len(rec['errors'])}件")
         for e in rec["errors"]:
             print("  -", e)
+        if "--monthly" in args or now_jst().day == 1 or not (HISTORY / "weather_monthly_series.json").exists():
+            for e in charts.update_monthly_series():
+                print("  - グラフ用月別値:", e)
         if "--monthly" in args or now_jst().day == 1:
             erec = econ.run()
             print(f"月次（エネルギー・物価・資材）: エラー {len(erec['errors'])}件")
