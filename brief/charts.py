@@ -175,8 +175,8 @@ def _axes(lo, hi, labels, every, unit):
     return "".join(g)
 
 
-def line_svg(labels, cur, prev, unit, every=3):
-    lo, hi = _scale(cur + prev)
+def line_svg(labels, cur, prev, unit, every=3, zero=False):
+    lo, hi = _scale(cur + prev, zero=zero)
     n = len(labels)
 
     def xy(i, v):
@@ -259,17 +259,17 @@ def section(today=None):
             '<div class="cgroup">週ごと（直近12週）</div>',
             _chart("日平均気温（週平均）", line_svg(w["labels"], w["temp"]["cur"], w["temp"]["prev"], "℃", 4),
                    {"labels": w["labels"], **w["temp"]}, "℃", "直近12週", "前年同期"),
-            _chart("降水量（週合計）", bar_svg(w["labels"], w["precip"]["cur"], w["precip"]["prev"], "mm", 4),
-                   {"labels": w["labels"], **w["precip"]}, "mm", "直近12週", "前年同期", bars=True),
-            _chart("日照時間（週合計）", bar_svg(w["labels"], w["sun"]["cur"], w["sun"]["prev"], "時間", 4),
-                   {"labels": w["labels"], **w["sun"]}, "時間", "直近12週", "前年同期", bars=True),
+            _chart("降水量（週合計）", line_svg(w["labels"], w["precip"]["cur"], w["precip"]["prev"], "mm", 4, zero=True),
+                   {"labels": w["labels"], **w["precip"]}, "mm", "直近12週", "前年同期"),
+            _chart("日照時間（週合計）", line_svg(w["labels"], w["sun"]["cur"], w["sun"]["prev"], "時間", 4, zero=True),
+                   {"labels": w["labels"], **w["sun"]}, "時間", "直近12週", "前年同期"),
             '<div class="cgroup">月ごと（直近12か月）</div>',
             _chart("月平均気温", line_svg(ms["labels"], ms["temp"]["cur"], ms["temp"]["prev"], "℃", 3),
                    {"labels": ms["labels"], **ms["temp"]}, "℃", "直近12か月", "前年同月"),
-            _chart("月降水量", bar_svg(ms["labels"], ms["precip"]["cur"], ms["precip"]["prev"], "mm", 3),
-                   {"labels": ms["labels"], **ms["precip"]}, "mm", "直近12か月", "前年同月", bars=True),
-            _chart("月日照時間", bar_svg(ms["labels"], ms["sun"]["cur"], ms["sun"]["prev"], "時間", 3),
-                   {"labels": ms["labels"], **ms["sun"]}, "時間", "直近12か月", "前年同月", bars=True),
+            _chart("月降水量", line_svg(ms["labels"], ms["precip"]["cur"], ms["precip"]["prev"], "mm", 3, zero=True),
+                   {"labels": ms["labels"], **ms["precip"]}, "mm", "直近12か月", "前年同月"),
+            _chart("月日照時間", line_svg(ms["labels"], ms["sun"]["cur"], ms["sun"]["prev"], "時間", 3, zero=True),
+                   {"labels": ms["labels"], **ms["sun"]}, "時間", "直近12か月", "前年同月"),
         ]
         tables = ('<details><summary>表で見る</summary>'
                   + _table(w["labels"], [w["temp"]["cur"], w["temp"]["prev"], w["precip"]["cur"], w["precip"]["prev"],
