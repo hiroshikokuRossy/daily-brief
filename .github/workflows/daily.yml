@@ -4,6 +4,8 @@ on:
   schedule:
     # 毎朝 5:40（日本時間）。気象庁の5時発表を取得するため。GitHub側で数分〜数十分遅れることがある
     - cron: "40 20 * * *"
+    # 毎朝 9:40（日本時間）。東京青果の相場表（9時ごろ更新）を取り込む
+    - cron: "40 0 * * *"
   workflow_dispatch: {}   # 手動実行ボタン
 
 permissions:
@@ -27,7 +29,13 @@ jobs:
       - name: データ取得・履歴追記・画面作成
         env:
           TZ: Asia/Tokyo
-        run: python run_daily.py
+        run: |
+          if [ "${{ github.event.schedule }}" = "40 0 * * *" ]; then
+            python run_daily.py --market
+            python run_daily.py --render
+          else
+            python run_daily.py
+          fi
       - name: 履歴と画面を保存
         run: |
           git config user.name "daily-brief-bot"

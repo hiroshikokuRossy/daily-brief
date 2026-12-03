@@ -1,8 +1,9 @@
 """履歴からスマホ向けの日次ブリーフ画面（docs/index.html）を作る。"""
+import unicodedata
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks, econ, weekly
+from . import weather, stocks, econ, weekly, market
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -349,12 +350,43 @@ def usda_section(u, fetched_at):
     return "".join(out)
 
 
+def ota_section(v):
+    if not v:
+        return ""
+    out = [f'<section><h2>大田市場 市況（{md(v["date"])}）</h2>',
+           f'<div class="src" style="margin:0 0 6px">本日の市況：{escape(v.get("trend_overall") or DASH)}'
+           f'　総入荷量：{fmt(v.get("total_tons"))}トン　★＝重点品目</div><table>'
+           '<tr><th class="l">品目・産地</th><th>値段<br><small>円</small></th><th>前日比<br>先週比</th><th>前年<br>同期比</th></tr>']
+    for g in v["groups"]:
+        out.append(f'<tr class="reg"><td colspan="4">{escape(g)}</td></tr>')
+        for it in [x for x in v["items"] if x["group"] == g]:
+            star = "★" if it["focus"] else ""
+            if not it["rows"]:
+                why = "相場表に掲載なし" if it["src_name"] is None else "本日の相場表になし"
+                out.append(f'<tr><td class="l pt">{star}{escape(it["label"])}<small>{why}</small></td>'
+                           f'<td>{DASH}</td><td>{DASH}</td><td>{DASH}</td></tr>')
+                continue
+            for i, r in enumerate(it["rows"]):
+                name = f'{star}{escape(it["label"])}' if i == 0 else ""
+                sub = unicodedata.normalize("NFKC", f'{r["area"]} {r["unit"]} {r["grade"]}')
+                mark = "<small>（中値）</small>" if r["kind"] == "中値" else ""
+                out.append(f'<tr><td class="l pt">{name}<small>{escape(sub)}</small></td>'
+                           f'<td>{price(r["price"])}{mark}</td>'
+                           f'{two_pct(r["dod"], r["wow"])}{two_pct(r["yoy"], None) if r["yoy"] is not None else f"<td>{DASH}</td>"}</tr>')
+    cmp = (f'前日比は{md(v["prev_date"])}、先週比は{md(v["week_date"])}、前年同期比は前年の同じ曜日の相場表との比較'
+           f'（同じ産地・規格。履歴がない間は「{DASH}」）。')
+    out.append(f'</table><div class="src">値段は高値（相場表で中値が空欄の品目が多いため）。中値があるものは中値を「（中値）」と表示。{cmp}<br>'
+               f'出所：{escape(v["src"])}（本人の業務確認用。転載禁止の表示あり）／取得 {short_time(v["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
 def build():
     cfg = weather.load_points()
     rec, mrec = weather.latest()
     srec, wrec = stocks.latest()
     erec = econ.latest()
     wkrec = weekly.latest()
+    mv = market.view()
     now = now_jst()
     errs = ((rec or {}).get("errors") or []) + ((srec or {}).get("errors") or [])
     if erec and erec.get("run_date") == (rec or {}).get("date"):
@@ -363,12 +395,13 @@ def build():
     if errs:
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
-    body = (weather_section(rec, cfg["regions"]) + weekly_section(rec, cfg["regions"])
+    body = (weather_section(rec, cfg["regions"]) + ota_section(mv) + weekly_section(rec, cfg["regions"])
             + market_section(srec) + weekly_stock_section(wrec) + weekly_items_section(wkrec)
             + monthly_section(mrec, cfg["regions"]) + econ_section(erec) + err_html)
     date = rec["date"] if rec else now.date().isoformat()
     html = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
 <title>日次ブリーフ</title><style>{CSS}</style></head><body>
 <header><h1>日次ブリーフ</h1><div class="date">{date}　（画面作成 {short_time(now.isoformat())}）</div></header>
 {body}
