@@ -101,20 +101,30 @@ def weekly_section(rec, regions):
     if not rec:
         return ""
     w0 = rec["points"][0]["weekly"]
-    out = ['<section><h2>日平均気温 週比較</h2><table>',
-           f'<tr><th class="l">産地</th><th>直近7日<br><small>{w0["recent_from"][5:]}〜{w0["recent_to"][5:]}</small></th>'
-           f'<th>前の7日<br><small>{w0["prev_from"][5:]}〜{w0["prev_to"][5:]}</small></th><th>差</th></tr>']
+    weeks0 = w0.get("weeks")
+    if not weeks0:  # 4週分の記録がない古い形式
+        weeks0 = [{"from": w0["recent_from"], "to": w0["recent_to"]}, {"from": w0["prev_from"], "to": w0["prev_to"]}]
+    names = ["直近", "1週前", "2週前", "3週前"]
+    head = "".join(f'<th>{names[i]}<br><small>{md(w["from"])}〜<br>{md(w["to"])}</small></th>' for i, w in enumerate(weeks0))
+    out = ['<section><h2>日平均気温 週比較（4週）</h2><table>', f'<tr><th class="l">産地</th>{head}</tr>']
     for reg, items in _grouped(rec["points"], regions):
-        out.append(f'<tr class="reg"><td colspan="4">{escape(reg)}</td></tr>')
+        out.append(f'<tr class="reg"><td colspan="{len(weeks0) + 1}">{escape(reg)}</td></tr>')
         for p in items:
-            w = p["weekly"]
-            rf = w.get("ref") or {}
-            out.append(f'<tr><td class="l pt">{escape(p["sanchi"])}<small>{escape(p["point"])}</small></td>'
-                       f'<td>{fmt(w["recent_avg"])}{refmark(w["recent_avg"], rf.get("recent_avg"))}</td>'
-                       f'<td>{fmt(w["prev_avg"])}{refmark(w["prev_avg"], rf.get("prev_avg"))}</td>'
-                       f'<td class="{cls_diff(w["diff"])}">{fmt(w["diff"], sign=True)}{refmark(w["diff"], rf.get("diff"))}</td></tr>')
-    out.append(f'</table><div class="src">日平均気温＝（最高＋最低）÷2、単位℃。1日でも欠測があれば「{DASH}」。'
-               f'<br>＊＝参考値（気象庁の「資料不足値」を含む）。<br>出所：{weather.SRC_ETRN}／取得 {short_time(rec["fetched_at"])}</div></section>')
+            pw = p["weekly"]
+            ws = pw.get("weeks") or [  # 古い形式の記録（直近と前週のみ）
+                {"avg": pw.get("recent_avg"), "ref": (pw.get("ref") or {}).get("recent_avg"),
+                 "diff": pw.get("diff"), "diff_ref": (pw.get("ref") or {}).get("diff")},
+                {"avg": pw.get("prev_avg"), "ref": (pw.get("ref") or {}).get("prev_avg"), "diff": None}]
+            cells = []
+            for w in ws:
+                d = w.get("diff")
+                sub = (f'<br><small class="{cls_diff(d)}">{fmt(d, sign=True)}{refmark(d, w.get("diff_ref"))}</small>'
+                       if d is not None else "<br><small>&nbsp;</small>")
+                cells.append(f'<td>{fmt(w["avg"])}{refmark(w["avg"], w.get("ref"))}{sub}</td>')
+            out.append(f'<tr><td class="l pt">{escape(p["sanchi"])}<small>{escape(p["point"])}</small></td>{"".join(cells)}</tr>')
+    out.append(f'</table><div class="src">日平均気温＝（最高＋最低）÷2 の7日平均、単位℃。下段は前の週との差。'
+               f'1日でも欠測があれば「{DASH}」。<br>＊＝参考値（気象庁の「資料不足値」を含む）。'
+               f'<br>出所：{weather.SRC_ETRN}／取得 {short_time(rec["fetched_at"])}</div></section>')
     return "".join(out)
 
 

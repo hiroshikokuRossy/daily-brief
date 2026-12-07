@@ -317,15 +317,25 @@ def _mean_daily(st, dates):
     return round(sum(vals) / len(vals), 1), ref
 
 
-def weekly_compare(st, today):
-    recent = [today - dt.timedelta(days=i) for i in range(1, 8)]
-    prev = [today - dt.timedelta(days=i) for i in range(8, 15)]
-    (a, ra), (b, rb) = _mean_daily(st, recent), _mean_daily(st, prev)
+def weekly_compare(st, today, n_weeks=4):
+    """直近7日（昨日まで）から7日ずつさかのぼった4週分の日平均気温。各週に前の週との差も付ける"""
+    weeks = []
+    for k in range(n_weeks):
+        days = [today - dt.timedelta(days=i) for i in range(1 + 7 * k, 8 + 7 * k)]
+        avg, ref = _mean_daily(st, days)
+        weeks.append({"from": days[-1].isoformat(), "to": days[0].isoformat(), "avg": avg, "ref": ref})
+    for k in range(n_weeks - 1):
+        a, b = weeks[k]["avg"], weeks[k + 1]["avg"]
+        weeks[k]["diff"] = round(a - b, 1) if a is not None and b is not None else None
+        weeks[k]["diff_ref"] = weeks[k]["ref"] or weeks[k + 1]["ref"]
+    weeks[-1]["diff"], weeks[-1]["diff_ref"] = None, False
+    w0, w1 = weeks[0], weeks[1]
     return {
-        "recent_from": recent[-1].isoformat(), "recent_to": recent[0].isoformat(), "recent_avg": a,
-        "prev_from": prev[-1].isoformat(), "prev_to": prev[0].isoformat(), "prev_avg": b,
-        "diff": round(a - b, 1) if a is not None and b is not None else None,
-        "ref": {"recent_avg": ra, "prev_avg": rb, "diff": ra or rb},
+        "weeks": weeks,
+        # 以前の形式（直近と前週の比較）も残す
+        "recent_from": w0["from"], "recent_to": w0["to"], "recent_avg": w0["avg"],
+        "prev_from": w1["from"], "prev_to": w1["to"], "prev_avg": w1["avg"],
+        "diff": w0["diff"], "ref": {"recent_avg": w0["ref"], "prev_avg": w1["ref"], "diff": w0["diff_ref"]},
     }
 
 
