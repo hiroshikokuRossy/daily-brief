@@ -6,7 +6,7 @@
          python run_daily.py --render   （取得せず画面だけ作り直す）
 """
 import sys
-from brief import weather, stocks, econ, weekly, market, charts, render
+from brief import weather, stocks, econ, weekly, market, charts, longrange, render
 from brief.common import HISTORY
 from brief.common import now_jst
 
@@ -29,6 +29,11 @@ if __name__ == "__main__":
             erec = econ.run()
             print(f"月次（エネルギー・物価・資材）: エラー {len(erec['errors'])}件")
             for e in erec["errors"]:
+                print("  -", e)
+        if "--weekly" in args or "--monthly" in args or now_jst().weekday() == 6 or now_jst().day == 1:
+            lr = longrange.run()
+            print(f"長期予報: エラー {len(lr['errors'])}件")
+            for e in lr["errors"]:
                 print("  -", e)
         if "--weekly" in args or now_jst().weekday() == 6:
             wk = weekly.run()

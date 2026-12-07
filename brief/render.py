@@ -1,9 +1,10 @@
 """履歴からスマホ向けの日次ブリーフ画面（docs/index.html）を作る。"""
+import re
 import unicodedata
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks, econ, weekly, market, charts
+from . import weather, stocks, econ, weekly, market, charts, longrange
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -28,6 +29,14 @@ tr.reg td{background:var(--head);font-size:12px;font-weight:700;text-align:left;
 .err{color:var(--up);font-size:12px}
 details summary{cursor:pointer;color:var(--sub);font-size:12px}
 .scroll{overflow-x:auto}
+.enso{font-size:13px;background:var(--head);border-radius:8px;padding:8px;margin-bottom:8px;line-height:1.5}
+.pbar{color:var(--sub);font-size:10px}
+.lrlist{font-size:13px;padding-left:18px;margin:6px 0}
+.minigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mini{border:1px solid var(--line);border-radius:8px;padding:4px 6px}
+.mini .mt{font-size:12px;font-weight:700}.mini .mt small{font-weight:400;color:var(--sub)}
+.mini .mv{font-size:13px;font-variant-numeric:tabular-nums}
+.mini svg{width:100%;height:auto;display:block}
 .ref{color:var(--sub);font-size:11px}
 """
 
@@ -97,6 +106,53 @@ def weather_section(rec, regions):
     return "".join(out)
 
 
+def four_week_chart(rec, regions):
+    """12産地の小さな折れ線（3週前→直近）。縦軸の1℃あたりの長さを全産地でそろえ、傾きを比べられるようにする"""
+    pts = []
+    for reg, items in _grouped(rec["points"], regions):
+        for p in items:
+            ws = (p["weekly"].get("weeks") or [])[::-1]  # 古い週から
+            pts.append((p, [w.get("avg") for w in ws], ws))
+    spans = [max(v for v in vals if v is not None) - min(v for v in vals if v is not None)
+             for _, vals, _ in pts if any(v is not None for v in vals)]
+    span = max(spans + [2.0]) + 1.0
+    W, H, L, R, T, B = 110, 66, 6, 6, 16, 6
+    cells = []
+    for p, vals, ws in pts:
+        got = [v for v in vals if v is not None]
+        if not got:
+            cells.append(f'<div class="mini"><div class="mt">{escape(p["sanchi"])}</div><div class="mv">{DASH}</div></div>')
+            continue
+        mid = (max(got) + min(got)) / 2
+        lo = mid - span / 2
+
+        def xy(i, v):
+            return L + (W - L - R) * i / max(1, len(vals) - 1), T + (H - T - B) * (1 - (v - lo) / span)
+        d, pen = [], False
+        for i, v in enumerate(vals):
+            if v is None:
+                pen = False
+                continue
+            x, y = xy(i, v)
+            d.append(f"{'L' if pen else 'M'}{x:.1f},{y:.1f}")
+            pen = True
+        dots = "".join(f'<circle cx="{xy(i, v)[0]:.1f}" cy="{xy(i, v)[1]:.1f}" r="{3.5 if i == len(vals) - 1 else 2}" '
+                       f'class="s1{" ring" if i == len(vals) - 1 else ""}"><title>{md(ws[i]["from"])}〜{md(ws[i]["to"])} {v}℃</title></circle>'
+                       for i, v in enumerate(vals) if v is not None)
+        last = vals[-1]
+        diff = ws[-1].get("diff")
+        dtxt = f'<span class="{cls_diff(diff)}">{fmt(diff, sign=True)}</span>' if diff is not None else ""
+        cells.append(f'<div class="mini"><div class="mt">{escape(p["sanchi"])} <small>{escape(p["point"])}</small></div>'
+                     f'<div class="mv">{fmt(last)}℃ {dtxt}</div>'
+                     f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{escape(p["sanchi"])}の4週の推移">'
+                     f'<path d="{" ".join(d)}" class="cur-line"/>{dots}</svg></div>')
+    w0 = (rec["points"][0]["weekly"].get("weeks") or [{}])
+    rng = f'{md(w0[-1].get("from"))}〜{md(w0[0].get("to"))}' if len(w0) == 4 else ""
+    return (f'<div class="viz-root"><div class="minigrid">{"".join(cells)}</div>'
+            f'<div class="src" style="margin:4px 0 8px">左から3週前→直近（{rng}）。大きい数字は直近の週平均、色付きは前週との差。'
+            f'縦の目盛りは全産地で同じ（1℃あたりの長さが共通）なので、線の傾きで変化の大きさを比べられる。</div></div>')
+
+
 def weekly_section(rec, regions):
     if not rec:
         return ""
@@ -106,7 +162,8 @@ def weekly_section(rec, regions):
         weeks0 = [{"from": w0["recent_from"], "to": w0["recent_to"]}, {"from": w0["prev_from"], "to": w0["prev_to"]}]
     names = ["直近", "1週前", "2週前", "3週前"]
     head = "".join(f'<th>{names[i]}<br><small>{md(w["from"])}〜<br>{md(w["to"])}</small></th>' for i, w in enumerate(weeks0))
-    out = ['<section><h2>日平均気温 週比較（4週）</h2><table>', f'<tr><th class="l">産地</th>{head}</tr>']
+    out = ['<section><h2>日平均気温 週比較（4週）</h2>', four_week_chart(rec, regions),
+           '<details><summary>表で見る</summary><table>', f'<tr><th class="l">産地</th>{head}</tr>']
     for reg, items in _grouped(rec["points"], regions):
         out.append(f'<tr class="reg"><td colspan="{len(weeks0) + 1}">{escape(reg)}</td></tr>')
         for p in items:
@@ -122,7 +179,7 @@ def weekly_section(rec, regions):
                        if d is not None else "<br><small>&nbsp;</small>")
                 cells.append(f'<td>{fmt(w["avg"])}{refmark(w["avg"], w.get("ref"))}{sub}</td>')
             out.append(f'<tr><td class="l pt">{escape(p["sanchi"])}<small>{escape(p["point"])}</small></td>{"".join(cells)}</tr>')
-    out.append(f'</table><div class="src">日平均気温＝（最高＋最低）÷2 の7日平均、単位℃。下段は前の週との差。'
+    out.append(f'</table></details><div class="src">日平均気温＝（最高＋最低）÷2 の7日平均、単位℃。表の下段は前の週との差。'
                f'1日でも欠測があれば「{DASH}」。<br>＊＝参考値（気象庁の「資料不足値」を含む）。'
                f'<br>出所：{weather.SRC_ETRN}／取得 {short_time(rec["fetched_at"])}</div></section>')
     return "".join(out)
@@ -390,6 +447,62 @@ def ota_section(v):
     return "".join(out)
 
 
+def _prob_cell(pr, wet=False):
+    """確率の最も大きい階級を表示（同率なら両方）"""
+    if not pr:
+        return f"<td>{DASH}</td>"
+    names = ({"below": "少", "normal": "並", "above": "多"} if wet else {"below": "低", "normal": "並", "above": "高"})
+    top = max(pr.values())
+    keys = [k for k in ("below", "normal", "above") if pr[k] == top]
+    lab = "〜".join(names[k] for k in keys)
+    cls = "up" if keys == ["above"] or keys == ["normal", "above"] else ("down" if keys == ["below"] or keys == ["below", "normal"] else "")
+    if wet:  # 雨は多い＝青、少ない＝赤
+        cls = {"up": "down", "down": "up"}.get(cls, cls)
+    return (f'<td class="{cls}">{lab}<small>{top}%</small><br>'
+            f'<small class="pbar">{pr["below"]}/{pr["normal"]}/{pr["above"]}</small></td>')
+
+
+def longrange_section(lr):
+    if not lr:
+        return ""
+    nat = lr.get("national") or {}
+
+    def hdr(kind):
+        n = nat.get(kind) or {}
+        t = (n.get("terms") or [{}])[0].get("name") or ""
+        t = unicodedata.normalize("NFKC", t).replace("向こう", "")
+        t = escape(t)
+        t = re.sub(r"\((\d+)月から(\d+)月\)", r"<br>\1〜\2月", t)
+        rep = n.get("report")
+        return f'{t}<br><small>{md(rep) if rep else DASH}発表</small>'
+    out = ['<section><h2>長期予報（気象庁）</h2>']
+    en = lr.get("enso")
+    if en:
+        out.append(f'<div class="enso"><b>エルニーニョ監視速報 {escape(en["no"])}</b>（{escape(en["published"])}）<br>'
+                   f'{escape(en["text"])}</div>')
+    for el, wet in (("気温", False), ("降水量", True)):
+        out.append(f'<div class="cgroup">{el}（平年と比べて）</div><table>'
+                   f'<tr><th class="l">地方<br><small>産地</small></th>'
+                   + "".join(f"<th>{hdr(k)}</th>" for k, _ in longrange.KINDS) + "</tr>")
+        for reg, code, sanchi in longrange.REGIONS:
+            r = (lr.get("regions") or {}).get(reg, {})
+            cells = "".join(_prob_cell(((r.get(k) or {}).get("terms") or [{}])[0].get("probs", {}).get(el), wet)
+                            for k, _ in longrange.KINDS)
+            out.append(f'<tr><td class="l pt">{escape(reg)}<small>{escape(sanchi)}</small></td>{cells}</tr>')
+        out.append("</table>")
+    heads = []
+    for k, label in longrange.KINDS:
+        h = (nat.get(k) or {}).get("headline")
+        if h:
+            heads.append(f"<li><b>{label}</b>：{escape(h)}</li>")
+    if heads:
+        out.append('<details><summary>全国の見通し（要点）</summary><ul class="lrlist">' + "".join(heads) + "</ul></details>")
+    out.append(f'<div class="src">各セルは最も確率の高い階級と、その確率。下段は 低い(少ない)/平年並/高い(多い) の確率％。'
+               f'気温は高い＝赤、降水量は多い＝青。暖候期予報は2月、寒候期予報は9月に発表。'
+               f'<br>出所：{escape(lr["src"])}／{escape((en or {}).get("src", ""))}／取得 {short_time(lr["fetched_at"])}</div></section>')
+    return "".join(out)
+
+
 def build():
     cfg = weather.load_points()
     rec, mrec = weather.latest()
@@ -397,6 +510,7 @@ def build():
     erec = econ.latest()
     wkrec = weekly.latest()
     mv = market.view()
+    lr = longrange.latest()
     now = now_jst()
     errs = ((rec or {}).get("errors") or []) + ((srec or {}).get("errors") or [])
     if erec and erec.get("run_date") == (rec or {}).get("date"):
@@ -406,7 +520,7 @@ def build():
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
     body = (weather_section(rec, cfg["regions"]) + ota_section(mv) + charts.market_section()
-            + weekly_section(rec, cfg["regions"]) + charts.section()
+            + weekly_section(rec, cfg["regions"]) + charts.section() + longrange_section(lr)
             + market_section(srec) + weekly_stock_section(wrec) + weekly_items_section(wkrec)
             + monthly_section(mrec, cfg["regions"]) + econ_section(erec) + err_html)
     date = rec["date"] if rec else now.date().isoformat()
