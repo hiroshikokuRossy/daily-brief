@@ -1831,7 +1831,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 10.3,
    "precip": 0.0,
@@ -1841,7 +1841,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.3,
    "min": 10.0,
    "precip": 2.0,
@@ -1851,7 +1851,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.6,
    "min": 9.0,
    "precip": 0.5,
@@ -1861,7 +1861,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 11.5,
    "precip": 11.0,
@@ -1871,7 +1871,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 11.5,
    "precip": 19.0,
@@ -1881,7 +1881,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.1,
    "min": 13.1,
    "precip": 0.5,
@@ -1891,7 +1891,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.9,
    "min": 10.0,
    "precip": 0.0,
@@ -1901,7 +1901,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.4,
    "min": 9.8,
    "precip": 0.0,
@@ -1911,7 +1911,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.8,
    "min": 8.4,
    "precip": 6.0,
@@ -1921,7 +1921,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.7,
    "min": 5.9,
    "precip": 1.0,
@@ -1931,7 +1931,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.6,
    "min": 2.7,
    "precip": 0.0,
@@ -1941,7 +1941,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.0,
    "min": 4.8,
    "precip": 0.0,
@@ -1951,7 +1951,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 6.5,
    "precip": 0.0,
@@ -1961,7 +1961,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 6.3,
    "precip": 0.0,
@@ -1971,7 +1971,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.3,
    "min": 10.5,
    "precip": 1.5,
@@ -1981,7 +1981,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 9.4,
    "precip": 0.0,
@@ -1991,7 +1991,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.4,
    "min": 9.3,
    "precip": 30.5,
@@ -2001,7 +2001,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.0,
    "min": 9.7,
    "precip": 6.5,
@@ -2011,7 +2011,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.6,
    "min": 7.5,
    "precip": 0.0,
@@ -2021,7 +2021,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.9,
    "min": 4.1,
    "precip": 0.0,
@@ -2031,7 +2031,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.4,
    "min": 0.9,
    "precip": 0.0,
@@ -2041,7 +2041,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.7,
    "min": 0.4,
    "precip": 0.0,
@@ -2051,7 +2051,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.5,
    "min": 0.6,
    "precip": 0.0,
@@ -2061,7 +2061,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.6,
    "min": 3.8,
    "precip": 2.0,
@@ -2071,7 +2071,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.6,
    "min": 3.5,
    "precip": 0.0,
@@ -2081,7 +2081,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.8,
    "min": 0.8,
    "precip": 0.0,
@@ -2091,7 +2091,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.2,
    "min": 4.0,
    "precip": 0.0,
@@ -2101,7 +2101,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 8.1,
    "precip": 6.0,
@@ -2111,7 +2111,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.7,
    "min": 5.5,
    "precip": 0.0,
@@ -2121,7 +2121,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.8,
    "min": 0.3,
    "precip": 0.0,
@@ -2131,7 +2131,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.4,
    "min": 1.2,
    "precip": 0.0,
@@ -2141,7 +2141,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 4.1,
    "precip": 0.0,
@@ -2151,7 +2151,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.9,
    "min": 6.9,
    "precip": 0.0,
@@ -2161,7 +2161,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.4,
    "min": 7.0,
    "precip": 0.0,
@@ -2171,7 +2171,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 3.2,
    "precip": 0.0,
@@ -2181,7 +2181,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.5,
    "min": 7.9,
    "precip": 0.5,
@@ -2191,7 +2191,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.1,
    "min": 11.6,
    "precip": 11.0,
@@ -2201,13 +2201,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.2,
    "min": 11.7,
    "precip": 11.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 8.1,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 12.9,
+   "min": 9.0,
+   "precip": 4.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_a1.php?prec_no=43&block_no=0363&year=2026&month=12&day=&view="
   }
  },
@@ -4043,7 +4053,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.0,
    "min": 14.0,
    "precip": 0.0,
@@ -4053,7 +4063,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 13.8,
    "precip": 12.5,
@@ -4063,7 +4073,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.9,
    "min": 12.4,
    "precip": 0.0,
@@ -4073,7 +4083,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.1,
    "min": 13.1,
    "precip": 13.5,
@@ -4083,7 +4093,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.2,
    "min": 13.1,
    "precip": 21.5,
@@ -4093,7 +4103,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 23.4,
    "min": 15.7,
    "precip": 0.0,
@@ -4103,7 +4113,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.7,
    "min": 12.3,
    "precip": 0.0,
@@ -4113,7 +4123,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.4,
    "min": 10.2,
    "precip": 0.0,
@@ -4123,7 +4133,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.9,
    "min": 9.6,
    "precip": 16.0,
@@ -4133,7 +4143,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.4,
    "min": 8.3,
    "precip": 10.5,
@@ -4143,7 +4153,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 7.2,
    "precip": 0.0,
@@ -4153,7 +4163,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.7,
    "min": 8.8,
    "precip": 0.0,
@@ -4163,7 +4173,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.4,
    "min": 10.1,
    "precip": 0.0,
@@ -4173,7 +4183,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 10.9,
    "precip": 0.0,
@@ -4183,7 +4193,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.9,
    "min": 12.7,
    "precip": 16.5,
@@ -4193,7 +4203,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 11.8,
    "precip": 0.0,
@@ -4203,7 +4213,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.2,
    "min": 10.0,
    "precip": 27.5,
@@ -4213,7 +4223,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.5,
    "min": 10.0,
    "precip": 20.0,
@@ -4223,7 +4233,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 12.7,
    "precip": 0.0,
@@ -4233,7 +4243,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 11.8,
    "precip": 0.0,
@@ -4243,7 +4253,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.5,
    "min": 8.1,
    "precip": 0.0,
@@ -4253,7 +4263,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.2,
    "min": 7.0,
    "precip": 0.0,
@@ -4263,7 +4273,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.9,
    "min": 5.0,
    "precip": 0.0,
@@ -4273,7 +4283,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 11.0,
    "precip": 11.0,
@@ -4283,7 +4293,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.1,
    "min": 8.0,
    "precip": 0.0,
@@ -4293,7 +4303,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.1,
    "min": 5.5,
    "precip": 0.0,
@@ -4303,7 +4313,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.6,
    "min": 8.5,
    "precip": 0.0,
@@ -4313,7 +4323,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.3,
    "min": 9.6,
    "precip": 16.0,
@@ -4323,7 +4333,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.4,
    "min": 8.5,
    "precip": 0.0,
@@ -4333,7 +4343,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.2,
    "min": 6.3,
    "precip": 0.0,
@@ -4343,7 +4353,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 7.9,
    "precip": 0.0,
@@ -4353,7 +4363,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 9.8,
    "precip": 0.0,
@@ -4363,7 +4373,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 11.1,
    "precip": 0.0,
@@ -4373,7 +4383,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 11.6,
    "precip": 0.0,
@@ -4383,7 +4393,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 8.0,
    "precip": 0.0,
@@ -4393,7 +4403,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.7,
    "min": 11.4,
    "precip": 0.0,
@@ -4403,7 +4413,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.2,
    "min": 11.9,
    "precip": 7.5,
@@ -4413,13 +4423,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.6,
    "min": 12.0,
    "precip": 4.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 7.1,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 14.6,
+   "min": 9.1,
+   "precip": 10.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=45&block_no=47682&year=2026&month=12&day=&view="
   }
  },
@@ -6255,7 +6275,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 23.8,
    "min": 10.9,
    "precip": 0.0,
@@ -6265,7 +6285,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.2,
    "min": 15.7,
    "precip": 1.0,
@@ -6275,7 +6295,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.0,
    "min": 12.4,
    "precip": 0.0,
@@ -6285,7 +6305,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 14.1,
    "precip": 0.0,
@@ -6295,7 +6315,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 24.7,
    "min": 15.3,
    "precip": 0.0,
@@ -6305,7 +6325,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 23.6,
    "min": 15.9,
    "precip": 0.0,
@@ -6315,7 +6335,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.4,
    "min": 11.1,
    "precip": 0.0,
@@ -6325,7 +6345,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 9.1,
    "precip": 0.0,
@@ -6335,7 +6355,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.6,
    "min": 12.6,
    "precip": 0.0,
@@ -6345,7 +6365,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 10.5,
    "precip": 1.0,
@@ -6355,7 +6375,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.0,
    "min": 8.6,
    "precip": 0.0,
@@ -6365,7 +6385,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.0,
    "min": 9.1,
    "precip": 0.0,
@@ -6375,7 +6395,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.9,
    "min": 12.3,
    "precip": 0.0,
@@ -6385,7 +6405,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 14.5,
    "precip": 5.0,
@@ -6395,7 +6415,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.4,
    "min": 16.1,
    "precip": 9.5,
@@ -6405,7 +6425,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.7,
    "min": 13.7,
    "precip": 0.0,
@@ -6415,7 +6435,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 15.1,
    "precip": 36.5,
@@ -6425,7 +6445,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.0,
    "min": 13.8,
    "precip": 0.0,
@@ -6435,7 +6455,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 10.4,
    "precip": 0.0,
@@ -6445,7 +6465,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.9,
    "min": 8.8,
    "precip": 0.0,
@@ -6455,7 +6475,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.6,
    "min": 7.5,
    "precip": 0.0,
@@ -6465,7 +6485,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.7,
    "min": 4.4,
    "precip": 0.0,
@@ -6475,7 +6495,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 2.3,
    "precip": 0.0,
@@ -6485,7 +6505,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 8.4,
    "precip": 6.0,
@@ -6495,7 +6515,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 4.9,
    "precip": 0.0,
@@ -6505,7 +6525,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 4.4,
    "precip": 0.0,
@@ -6515,7 +6535,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.8,
    "min": 9.8,
    "precip": 1.0,
@@ -6525,7 +6545,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 9.5,
    "precip": 0.5,
@@ -6535,7 +6555,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.0,
    "min": 5.2,
    "precip": 0.0,
@@ -6545,7 +6565,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.1,
    "min": 2.7,
    "precip": 0.0,
@@ -6555,7 +6575,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 23.4,
    "min": 7.0,
    "precip": 0.0,
@@ -6565,7 +6585,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 9.7,
    "precip": 0.0,
@@ -6575,7 +6595,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.0,
    "min": 14.1,
    "precip": 2.0,
@@ -6585,7 +6605,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.3,
    "min": 10.2,
    "precip": 0.0,
@@ -6595,7 +6615,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 8.8,
    "precip": 0.0,
@@ -6605,7 +6625,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.7,
    "min": 18.0,
    "precip": 152.5,
@@ -6615,7 +6635,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 17.3,
    "precip": 13.0,
@@ -6625,13 +6645,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 24.8,
    "min": 17.6,
    "precip": 0.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 2.5,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 19.9,
+   "min": 14.1,
+   "precip": 1.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 1.7,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=83&block_no=47815&year=2026&month=12&day=&view="
   }
  },
@@ -8476,7 +8506,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.7,
    "min": 7.9,
    "precip": 0.0,
@@ -8486,7 +8516,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 11.0,
    "precip": 1.0,
@@ -8496,7 +8526,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 8.2,
    "precip": 0.0,
@@ -8506,7 +8536,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 10.4,
    "precip": 6.5,
@@ -8516,7 +8546,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.8,
    "min": 11.7,
    "precip": 18.5,
@@ -8526,7 +8556,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 24.5,
    "min": 11.9,
    "precip": 0.0,
@@ -8536,7 +8566,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.8,
    "min": 7.1,
    "precip": 0.0,
@@ -8546,7 +8576,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 4.2,
    "precip": 0.0,
@@ -8556,7 +8586,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.6,
    "min": 7.1,
    "precip": 10.0,
@@ -8566,7 +8596,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.9,
    "min": 5.4,
    "precip": 0.0,
@@ -8576,7 +8606,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.3,
    "min": 2.8,
    "precip": 0.0,
@@ -8586,7 +8616,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 3.5,
    "precip": 0.0,
@@ -8596,7 +8626,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.5,
    "min": 5.7,
    "precip": 0.0,
@@ -8606,7 +8636,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.5,
    "min": 6.2,
    "precip": 0.0,
@@ -8616,7 +8646,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 11.2,
    "precip": 3.5,
@@ -8626,7 +8656,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.0,
    "min": 8.7,
    "precip": 0.0,
@@ -8636,7 +8666,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.1,
    "min": 8.6,
    "precip": 26.0,
@@ -8646,7 +8676,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 9.1,
    "precip": 16.5,
@@ -8656,7 +8686,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 7.7,
    "precip": 0.0,
@@ -8666,7 +8696,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.1,
    "min": 4.6,
    "precip": 0.0,
@@ -8676,7 +8706,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.7,
    "min": 1.2,
    "precip": 0.0,
@@ -8686,7 +8716,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 0.6,
    "precip": 0.0,
@@ -8696,7 +8726,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.3,
    "min": -0.4,
    "precip": 0.0,
@@ -8706,7 +8736,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 3.8,
    "precip": 1.5,
@@ -8716,7 +8746,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.5,
    "min": 2.7,
    "precip": 0.0,
@@ -8726,7 +8756,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.9,
    "min": 0.1,
    "precip": 0.0,
@@ -8736,7 +8766,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.6,
    "min": 3.6,
    "precip": 0.0,
@@ -8746,7 +8776,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 7.8,
    "precip": 7.0,
@@ -8756,7 +8786,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.7,
    "min": 2.6,
    "precip": 0.0,
@@ -8766,7 +8796,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.7,
    "min": 0.1,
    "precip": 0.0,
@@ -8776,7 +8806,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.5,
    "min": 0.9,
    "precip": 0.0,
@@ -8786,7 +8816,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.8,
    "min": 5.0,
    "precip": 0.0,
@@ -8796,7 +8826,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 7.5,
    "precip": 0.0,
@@ -8806,7 +8836,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.3,
    "min": 6.2,
    "precip": 0.0,
@@ -8816,7 +8846,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 3.2,
    "precip": 0.0,
@@ -8826,7 +8856,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.4,
    "min": 9.6,
    "precip": 1.5,
@@ -8836,7 +8866,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.5,
    "min": 10.8,
    "precip": 15.5,
@@ -8846,13 +8876,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.1,
    "min": 9.9,
    "precip": 9.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 8.5,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 11.8,
+   "min": 7.3,
+   "precip": 11.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=2026&month=12&day=&view="
   }
  },
@@ -10688,7 +10728,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.5,
    "min": 11.5,
    "precip": 0.0,
@@ -10698,7 +10738,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.5,
    "min": 15.1,
    "precip": 2.5,
@@ -10708,7 +10748,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.8,
    "min": 11.4,
    "precip": 0.0,
@@ -10718,7 +10758,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 12.7,
    "precip": 1.5,
@@ -10728,7 +10768,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 13.0,
    "precip": 16.0,
@@ -10738,7 +10778,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.6,
    "min": 11.5,
    "precip": 0.0,
@@ -10748,7 +10788,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 8.8,
    "precip": 0.0,
@@ -10758,7 +10798,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 7.2,
    "precip": 0.0,
@@ -10768,7 +10808,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.6,
    "min": 11.9,
    "precip": 3.5,
@@ -10778,7 +10818,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 9.3,
    "precip": 0.5,
@@ -10788,7 +10828,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.1,
    "min": 7.1,
    "precip": 0.0,
@@ -10798,7 +10838,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.7,
    "min": 9.3,
    "precip": 0.0,
@@ -10808,7 +10848,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.2,
    "min": 11.6,
    "precip": 0.0,
@@ -10818,7 +10858,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.6,
    "min": 13.3,
    "precip": 8.5,
@@ -10828,7 +10868,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.9,
    "min": 14.8,
    "precip": 42.5,
@@ -10838,7 +10878,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.5,
    "min": 13.1,
    "precip": 0.0,
@@ -10848,7 +10888,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.0,
    "min": 11.5,
    "precip": 10.5,
@@ -10858,7 +10898,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.8,
    "min": 11.8,
    "precip": 0.0,
@@ -10868,7 +10908,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.6,
    "min": 7.9,
    "precip": 0.5,
@@ -10878,7 +10918,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.2,
    "min": 5.9,
    "precip": 0.5,
@@ -10888,7 +10928,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 3.8,
    "precip": 0.0,
@@ -10898,7 +10938,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.3,
    "min": 3.0,
    "precip": 0.0,
@@ -10908,7 +10948,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.5,
    "min": 1.8,
    "precip": 0.0,
@@ -10918,7 +10958,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.4,
    "min": 8.0,
    "precip": 21.5,
@@ -10928,7 +10968,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.8,
    "min": 5.9,
    "precip": 0.0,
@@ -10938,7 +10978,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.5,
    "min": 4.2,
    "precip": 0.0,
@@ -10948,7 +10988,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.7,
    "min": 9.2,
    "precip": 1.5,
@@ -10958,7 +10998,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.7,
    "min": 8.1,
    "precip": 2.5,
@@ -10968,7 +11008,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.2,
    "min": 4.6,
    "precip": 1.0,
@@ -10978,7 +11018,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.3,
    "min": 2.5,
    "precip": 0.0,
@@ -10988,7 +11028,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.4,
    "min": 8.3,
    "precip": 0.0,
@@ -10998,7 +11038,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.6,
    "min": 9.9,
    "precip": 0.0,
@@ -11008,7 +11048,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.5,
    "min": 13.1,
    "precip": 13.0,
@@ -11018,7 +11058,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 9.5,
    "precip": 0.0,
@@ -11028,7 +11068,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.5,
    "min": 8.8,
    "precip": 0.0,
@@ -11038,7 +11078,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.0,
    "min": 15.5,
    "precip": 60.0,
@@ -11048,7 +11088,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.9,
    "min": 17.2,
    "precip": 32.0,
@@ -11058,7 +11098,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 16.9,
    "precip": 0.0,
@@ -11070,6 +11110,18 @@
    ],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 0.6,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 18.7,
+   "min": 12.8,
+   "precip": 0.0,
+   "ref": [
+    "precip"
+   ],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": null,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=2026&month=12&day=&view="
   }
  },
@@ -12905,7 +12957,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.0,
    "min": 13.5,
    "precip": 0.0,
@@ -12915,7 +12967,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 13.7,
    "precip": 0.0,
@@ -12925,7 +12977,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.4,
    "min": 14.6,
    "precip": 0.0,
@@ -12935,7 +12987,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.7,
    "min": 15.7,
    "precip": 0.0,
@@ -12945,7 +12997,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 24.2,
    "min": 15.9,
    "precip": 2.0,
@@ -12955,7 +13007,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.3,
    "min": 15.5,
    "precip": 0.0,
@@ -12965,7 +13017,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.0,
    "min": 11.5,
    "precip": 0.0,
@@ -12975,7 +13027,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 10.0,
    "precip": 0.0,
@@ -12985,7 +13037,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.0,
    "min": 12.4,
    "precip": 1.0,
@@ -12995,7 +13047,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.4,
    "min": 10.7,
    "precip": 13.0,
@@ -13005,7 +13057,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.8,
    "min": 8.6,
    "precip": 0.0,
@@ -13015,7 +13067,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 8.9,
    "precip": 0.0,
@@ -13025,7 +13077,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.5,
    "min": 13.2,
    "precip": 0.0,
@@ -13035,7 +13087,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.6,
    "min": 12.9,
    "precip": 2.5,
@@ -13045,7 +13097,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 15.7,
    "precip": 7.0,
@@ -13055,7 +13107,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.7,
    "min": 13.6,
    "precip": 0.5,
@@ -13065,7 +13117,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.3,
    "min": 10.6,
    "precip": 9.0,
@@ -13075,7 +13127,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.0,
    "min": 12.7,
    "precip": 0.5,
@@ -13085,7 +13137,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.9,
    "min": 8.3,
    "precip": 1.0,
@@ -13095,7 +13147,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.1,
    "min": 5.5,
    "precip": 0.0,
@@ -13105,7 +13157,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.5,
    "min": 5.9,
    "precip": 0.0,
@@ -13115,7 +13167,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.5,
    "min": 5.7,
    "precip": 0.0,
@@ -13125,7 +13177,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.2,
    "min": 3.7,
    "precip": 0.0,
@@ -13135,7 +13187,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.2,
    "min": 8.6,
    "precip": 6.5,
@@ -13145,7 +13197,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.8,
    "min": 6.0,
    "precip": 0.0,
@@ -13155,7 +13207,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.9,
    "min": 4.5,
    "precip": 0.0,
@@ -13165,7 +13217,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.4,
    "min": 7.5,
    "precip": 5.5,
@@ -13175,7 +13227,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.7,
    "min": 9.4,
    "precip": 0.5,
@@ -13185,7 +13237,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.6,
    "min": 6.6,
    "precip": 0.0,
@@ -13195,7 +13247,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.2,
    "min": 4.0,
    "precip": 0.0,
@@ -13205,7 +13257,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.8,
    "min": 6.7,
    "precip": 0.0,
@@ -13215,7 +13267,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 9.9,
    "precip": 0.0,
@@ -13225,7 +13277,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.2,
    "min": 12.7,
    "precip": 1.0,
@@ -13235,7 +13287,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.8,
    "min": 8.9,
    "precip": 0.0,
@@ -13245,7 +13297,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 7.7,
    "precip": 0.0,
@@ -13255,7 +13307,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.7,
    "min": 14.7,
    "precip": 47.5,
@@ -13265,7 +13317,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 16.5,
    "precip": 6.0,
@@ -13275,13 +13327,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.1,
    "min": 16.3,
    "precip": 0.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 4.6,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 18.8,
+   "min": 13.6,
+   "precip": 0.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=71&block_no=47895&year=2026&month=12&day=&view="
   }
  },
@@ -15127,7 +15189,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.2,
    "min": 4.7,
    "precip": 0.0,
@@ -15137,7 +15199,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.9,
    "min": 3.2,
    "precip": 0.0,
@@ -15147,7 +15209,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.7,
    "min": 3.0,
    "precip": 7.0,
@@ -15157,7 +15219,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.4,
    "min": 2.2,
    "precip": 3.5,
@@ -15167,7 +15229,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.8,
    "min": 2.6,
    "precip": 14.5,
@@ -15177,7 +15239,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.8,
    "min": 1.7,
    "precip": 4.0,
@@ -15187,7 +15249,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.4,
    "min": -1.3,
    "precip": 14.5,
@@ -15197,7 +15259,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.6,
    "min": 0.6,
    "precip": 0.0,
@@ -15207,7 +15269,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.3,
    "min": -1.1,
    "precip": 0.0,
@@ -15217,7 +15279,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 1.8,
    "min": -3.9,
    "precip": 3.0,
@@ -15227,7 +15289,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 4.9,
    "min": -2.7,
    "precip": 0.0,
@@ -15237,7 +15299,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.6,
    "min": 2.2,
    "precip": 0.0,
@@ -15247,7 +15309,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.1,
    "min": 5.6,
    "precip": 0.0,
@@ -15257,7 +15319,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.8,
    "min": 4.0,
    "precip": 0.0,
@@ -15267,7 +15329,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.7,
    "min": 3.2,
    "precip": 6.5,
@@ -15277,7 +15339,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.2,
    "min": 1.2,
    "precip": 4.0,
@@ -15287,7 +15349,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 5.7,
    "min": 1.0,
    "precip": 0.5,
@@ -15297,7 +15359,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.9,
    "min": 3.1,
    "precip": 3.0,
@@ -15307,7 +15369,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.5,
    "min": -1.9,
    "precip": 21.5,
@@ -15317,7 +15379,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 0.7,
    "min": -2.9,
    "precip": 8.0,
@@ -15327,7 +15389,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.5,
    "min": -1.3,
    "precip": 11.0,
@@ -15337,7 +15399,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 4.1,
    "min": -1.8,
    "precip": 0.0,
@@ -15347,7 +15409,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.0,
    "min": 0.3,
    "precip": 0.0,
@@ -15357,7 +15419,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.9,
    "min": -1.1,
    "precip": 6.5,
@@ -15367,7 +15429,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": -0.7,
    "min": -3.5,
    "precip": 0.5,
@@ -15377,7 +15439,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.4,
    "min": -0.8,
    "precip": 5.0,
@@ -15387,7 +15449,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.7,
    "min": 0.8,
    "precip": 0.0,
@@ -15397,7 +15459,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.0,
    "min": 4.4,
    "precip": 10.0,
@@ -15407,7 +15469,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 4.6,
    "min": -1.3,
    "precip": 1.0,
@@ -15417,7 +15479,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.4,
    "min": 0.4,
    "precip": 4.0,
@@ -15427,7 +15489,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.0,
    "min": 2.4,
    "precip": 13.0,
@@ -15437,7 +15499,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.0,
    "min": 0.4,
    "precip": 0.0,
@@ -15447,7 +15509,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.2,
    "min": 0.1,
    "precip": 27.5,
@@ -15457,7 +15519,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 2.4,
    "min": -1.5,
    "precip": 2.5,
@@ -15467,7 +15529,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 4.0,
    "min": -1.8,
    "precip": 4.5,
@@ -15477,7 +15539,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 2.2,
    "min": -1.4,
    "precip": 1.0,
@@ -15487,7 +15549,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 1.6,
    "min": -2.7,
    "precip": 1.5,
@@ -15497,7 +15559,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 1.8,
    "min": -2.7,
    "precip": 8.0,
@@ -15505,11 +15567,21 @@
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 0.2,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 0.6,
+   "min": -3.7,
+   "precip": 13.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.8,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=2026&month=12&day=&view="
   }
  },
  "松江": {
   "2025-09-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 35.7,
    "min": 25.2,
    "precip": 0.0,
@@ -15519,7 +15591,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.5,
    "min": 26.4,
    "precip": 1.0,
@@ -15529,7 +15601,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.4,
    "min": 25.2,
    "precip": 0.0,
@@ -15544,7 +15616,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 28.2,
    "min": 24.7,
    "precip": 0.0,
@@ -15559,7 +15631,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.0,
    "min": 22.7,
    "precip": 0.0,
@@ -15569,7 +15641,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.1,
    "min": 25.0,
    "precip": 0.0,
@@ -15579,7 +15651,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 30.7,
    "min": 24.1,
    "precip": 37.0,
@@ -15589,7 +15661,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 27.4,
    "min": 23.9,
    "precip": 16.5,
@@ -15599,7 +15671,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.4,
    "min": 23.4,
    "precip": 54.0,
@@ -15609,7 +15681,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 31.1,
    "min": 22.2,
    "precip": 0.0,
@@ -15619,7 +15691,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 28.8,
    "min": 24.4,
    "precip": 0.5,
@@ -15629,7 +15701,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 30.5,
    "min": 24.6,
    "precip": 20.5,
@@ -15639,7 +15711,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 31.0,
    "min": 24.4,
    "precip": 80.5,
@@ -15649,7 +15721,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 31.9,
    "min": 25.3,
    "precip": 0.0,
@@ -15659,7 +15731,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.2,
    "min": 24.8,
    "precip": 0.0,
@@ -15669,7 +15741,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 33.5,
    "min": 25.1,
    "precip": 8.5,
@@ -15679,7 +15751,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 27.7,
    "min": 20.6,
    "precip": 40.5,
@@ -15689,7 +15761,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 26.6,
    "min": 20.8,
    "precip": 0.0,
@@ -15699,7 +15771,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 29.6,
    "min": 22.0,
    "precip": 22.5,
@@ -15709,7 +15781,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 26.8,
    "min": 21.0,
    "precip": 2.0,
@@ -15719,7 +15791,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 26.8,
    "min": 18.2,
    "precip": 0.0,
@@ -15729,7 +15801,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 27.0,
    "min": 20.5,
    "precip": 0.0,
@@ -15739,7 +15811,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 30.9,
    "min": 20.4,
    "precip": 3.0,
@@ -15749,7 +15821,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 30.9,
    "min": 23.5,
    "precip": 9.5,
@@ -15759,7 +15831,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 28.3,
    "min": 21.8,
    "precip": 20.0,
@@ -15769,7 +15841,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 27.3,
    "min": 19.7,
    "precip": 0.0,
@@ -15779,7 +15851,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 28.4,
    "min": 18.0,
    "precip": 20.0,
@@ -15789,7 +15861,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.4,
    "min": 20.7,
    "precip": 8.0,
@@ -15799,7 +15871,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2025&month=9&day=&view="
   },
   "2025-09-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 25.3,
    "min": 18.2,
    "precip": 5.0,
@@ -17339,7 +17411,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.2,
    "min": 9.9,
    "precip": 0.0,
@@ -17349,7 +17421,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 14.6,
    "precip": 18.0,
@@ -17359,7 +17431,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 12.1,
    "precip": 0.0,
@@ -17369,7 +17441,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 10.4,
    "precip": 0.0,
@@ -17379,7 +17451,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 11.8,
    "precip": 5.5,
@@ -17389,7 +17461,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 13.4,
    "precip": 0.5,
@@ -17399,7 +17471,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.7,
    "min": 8.5,
    "precip": 0.0,
@@ -17409,7 +17481,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.1,
    "min": 7.6,
    "precip": 0.0,
@@ -17419,7 +17491,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.6,
    "min": 10.4,
    "precip": 25.0,
@@ -17429,7 +17501,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.9,
    "min": 8.0,
    "precip": 14.5,
@@ -17439,7 +17511,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.1,
    "min": 7.3,
    "precip": 0.0,
@@ -17449,7 +17521,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.2,
    "min": 7.1,
    "precip": 0.0,
@@ -17459,7 +17531,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.1,
    "min": 9.7,
    "precip": 0.0,
@@ -17469,7 +17541,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.8,
    "min": 11.7,
    "precip": 6.0,
@@ -17479,7 +17551,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 14.9,
    "precip": 14.0,
@@ -17489,7 +17561,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 12.0,
    "precip": 2.0,
@@ -17499,7 +17571,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.4,
    "min": 8.4,
    "precip": 5.5,
@@ -17509,7 +17581,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.4,
    "min": 10.4,
    "precip": 15.0,
@@ -17519,7 +17591,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.6,
    "min": 5.8,
    "precip": 13.5,
@@ -17529,7 +17601,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.4,
    "min": 4.8,
    "precip": 5.5,
@@ -17539,7 +17611,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.6,
    "min": 4.4,
    "precip": 2.0,
@@ -17549,7 +17621,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.9,
    "min": 3.4,
    "precip": 2.5,
@@ -17559,7 +17631,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.8,
    "min": 2.1,
    "precip": 0.0,
@@ -17569,7 +17641,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.5,
    "min": 5.5,
    "precip": 26.5,
@@ -17579,7 +17651,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.4,
    "min": 5.8,
    "precip": 0.0,
@@ -17589,7 +17661,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.5,
    "min": 6.6,
    "precip": 0.0,
@@ -17599,7 +17671,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.4,
    "min": 7.1,
    "precip": 0.0,
@@ -17609,7 +17681,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.1,
    "min": 6.8,
    "precip": 15.0,
@@ -17619,7 +17691,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.0,
    "min": 3.5,
    "precip": 9.5,
@@ -17629,7 +17701,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 2.0,
    "precip": 0.0,
@@ -17639,7 +17711,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.4,
    "min": 12.8,
    "precip": 0.0,
@@ -17649,7 +17721,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.1,
    "min": 9.8,
    "precip": 0.0,
@@ -17659,7 +17731,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 9.4,
    "precip": 21.0,
@@ -17669,7 +17741,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.2,
    "min": 5.8,
    "precip": 0.0,
@@ -17679,7 +17751,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.6,
    "min": 7.5,
    "precip": 0.0,
@@ -17689,7 +17761,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.5,
    "min": 15.3,
    "precip": 25.0,
@@ -17699,7 +17771,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 15.3,
    "precip": 24.0,
@@ -17709,10 +17781,20 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.0,
    "min": 13.3,
    "precip": 19.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=68&block_no=47741&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 13.4,
+   "min": 10.2,
+   "precip": 10.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 0.0,
@@ -19560,7 +19642,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.9,
    "min": 13.5,
    "precip": 0.0,
@@ -19570,7 +19652,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.2,
    "min": 13.0,
    "precip": 2.5,
@@ -19580,7 +19662,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.8,
    "min": 14.0,
    "precip": 0.0,
@@ -19590,7 +19672,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.3,
    "min": 12.8,
    "precip": 1.0,
@@ -19600,7 +19682,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.6,
    "min": 14.7,
    "precip": 1.5,
@@ -19610,7 +19692,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 23.2,
    "min": 15.0,
    "precip": 0.0,
@@ -19620,7 +19702,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.9,
    "min": 11.1,
    "precip": 0.0,
@@ -19630,7 +19712,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 10.0,
    "precip": 0.0,
@@ -19640,7 +19722,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 11.4,
    "precip": 0.0,
@@ -19650,7 +19732,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.3,
    "min": 10.9,
    "precip": 4.0,
@@ -19660,7 +19742,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.5,
    "min": 7.3,
    "precip": 0.0,
@@ -19670,7 +19752,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.5,
    "min": 8.0,
    "precip": 0.0,
@@ -19680,7 +19762,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.4,
    "min": 10.7,
    "precip": 0.0,
@@ -19690,7 +19772,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.3,
    "min": 11.6,
    "precip": 0.0,
@@ -19700,7 +19782,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 14.1,
    "precip": 9.0,
@@ -19710,7 +19792,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.9,
    "min": 12.5,
    "precip": 0.0,
@@ -19720,7 +19802,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.1,
    "min": 10.8,
    "precip": 7.5,
@@ -19730,7 +19812,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.3,
    "min": 14.3,
    "precip": 0.5,
@@ -19740,7 +19822,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 9.1,
    "precip": 0.0,
@@ -19750,7 +19832,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 7.8,
    "precip": 0.0,
@@ -19760,7 +19842,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.1,
    "min": 6.4,
    "precip": 0.0,
@@ -19770,7 +19852,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.5,
    "min": 5.1,
    "precip": 0.0,
@@ -19780,7 +19862,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 3.1,
    "precip": 0.0,
@@ -19790,7 +19872,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.1,
    "min": 7.1,
    "precip": 4.5,
@@ -19800,7 +19882,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.0,
    "min": 5.8,
    "precip": 0.0,
@@ -19810,7 +19892,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.8,
    "min": 4.3,
    "precip": 0.0,
@@ -19820,7 +19902,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.1,
    "min": 6.1,
    "precip": 2.0,
@@ -19830,7 +19912,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.8,
    "min": 11.4,
    "precip": 6.5,
@@ -19840,7 +19922,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.8,
    "min": 6.5,
    "precip": 0.0,
@@ -19850,7 +19932,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.1,
    "min": 3.8,
    "precip": 0.0,
@@ -19860,7 +19942,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.8,
    "min": 6.1,
    "precip": 0.0,
@@ -19870,7 +19952,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 9.9,
    "precip": 0.0,
@@ -19880,7 +19962,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.3,
    "min": 10.4,
    "precip": 3.5,
@@ -19890,7 +19972,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.6,
    "min": 9.4,
    "precip": 0.0,
@@ -19900,7 +19982,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.0,
    "min": 7.0,
    "precip": 0.0,
@@ -19910,7 +19992,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.5,
    "min": 11.7,
    "precip": 12.0,
@@ -19920,7 +20002,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.7,
    "min": 14.2,
    "precip": 5.5,
@@ -19930,13 +20012,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.5,
    "min": 15.1,
    "precip": 4.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 3.5,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 18.2,
+   "min": 12.8,
+   "precip": 0.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.3,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=53&block_no=47651&year=2026&month=12&day=&view="
   }
  },
@@ -21772,7 +21864,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.2,
    "min": 7.3,
    "precip": 0.5,
@@ -21782,7 +21874,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.7,
    "min": 6.8,
    "precip": 6.5,
@@ -21792,7 +21884,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.8,
    "min": 3.3,
    "precip": 0.0,
@@ -21802,7 +21894,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.9,
    "min": 2.4,
    "precip": 0.0,
@@ -21812,7 +21904,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.1,
    "min": 6.3,
    "precip": 8.5,
@@ -21822,7 +21914,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.8,
    "min": 6.8,
    "precip": 1.5,
@@ -21832,7 +21924,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.0,
    "min": 2.6,
    "precip": 2.0,
@@ -21842,7 +21934,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.4,
    "min": 1.2,
    "precip": 0.0,
@@ -21852,7 +21944,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.4,
    "min": 0.8,
    "precip": 0.0,
@@ -21862,7 +21954,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.3,
    "min": 0.6,
    "precip": 0.0,
@@ -21872,7 +21964,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.2,
    "min": -1.8,
    "precip": 0.0,
@@ -21884,7 +21976,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.7,
    "min": -2.6,
    "precip": 0.0,
@@ -21896,7 +21988,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.8,
    "min": 4.8,
    "precip": 10.0,
@@ -21906,7 +21998,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.5,
    "min": 5.3,
    "precip": 0.0,
@@ -21916,7 +22008,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.6,
    "min": 8.7,
    "precip": 12.0,
@@ -21926,7 +22018,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.3,
    "min": 2.0,
    "precip": 1.0,
@@ -21936,7 +22028,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.4,
    "min": -0.2,
    "precip": 5.5,
@@ -21951,7 +22043,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.7,
    "min": 4.6,
    "precip": 23.0,
@@ -21966,7 +22058,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.5,
    "min": 0.5,
    "precip": 3.5,
@@ -21976,7 +22068,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 2.7,
    "min": 0.1,
    "precip": 7.5,
@@ -21986,7 +22078,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 2.2,
    "min": -1.3,
    "precip": 0.0,
@@ -21996,7 +22088,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.4,
    "min": -2.4,
    "precip": 0.5,
@@ -22006,7 +22098,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 6.2,
    "min": -1.6,
    "precip": 0.0,
@@ -22016,7 +22108,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 5.8,
    "min": 2.7,
    "precip": 4.0,
@@ -22026,7 +22118,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 3.6,
    "min": -0.5,
    "precip": 0.0,
@@ -22036,7 +22128,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.7,
    "min": -0.5,
    "precip": 6.5,
@@ -22046,7 +22138,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.8,
    "min": 6.7,
    "precip": 3.0,
@@ -22056,7 +22148,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.8,
    "min": 5.7,
    "precip": 12.5,
@@ -22066,7 +22158,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.2,
    "min": 2.0,
    "precip": 0.0,
@@ -22076,7 +22168,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.1,
    "min": 1.9,
    "precip": 2.5,
@@ -22086,7 +22178,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.2,
    "min": 6.4,
    "precip": 5.0,
@@ -22096,7 +22188,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.3,
    "min": 1.5,
    "precip": 0.0,
@@ -22106,7 +22198,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.8,
    "min": -0.7,
    "precip": 11.5,
@@ -22116,7 +22208,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 7.2,
    "min": 3.3,
    "precip": 0.0,
@@ -22126,7 +22218,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.9,
    "min": 3.8,
    "precip": 0.5,
@@ -22136,7 +22228,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.0,
    "min": 3.9,
    "precip": 1.5,
@@ -22146,7 +22238,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.3,
    "min": 3.8,
    "precip": 0.0,
@@ -22156,13 +22248,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.7,
    "min": 2.9,
    "precip": 17.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 0.2,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 7.1,
+   "min": 1.4,
+   "precip": 0.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.7,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=33&block_no=47584&year=2026&month=12&day=&view="
   }
  },
@@ -23998,7 +24100,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.8,
    "min": 13.9,
    "precip": 0.0,
@@ -24008,7 +24110,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 16.1,
    "precip": 1.0,
@@ -24018,7 +24120,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.2,
    "min": 14.1,
    "precip": 0.0,
@@ -24028,7 +24130,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.7,
    "min": 14.4,
    "precip": 0.0,
@@ -24038,7 +24140,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.7,
    "min": 17.3,
    "precip": 5.0,
@@ -24048,7 +24150,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.7,
    "min": 14.5,
    "precip": 0.0,
@@ -24058,7 +24160,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.0,
    "min": 11.1,
    "precip": 0.0,
@@ -24068,7 +24170,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 10.0,
    "precip": 0.0,
@@ -24078,7 +24180,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.7,
    "min": 13.0,
    "precip": 0.5,
@@ -24088,7 +24190,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.9,
    "min": 9.6,
    "precip": 1.5,
@@ -24098,7 +24200,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.3,
    "min": 8.7,
    "precip": 0.0,
@@ -24108,7 +24210,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.5,
    "min": 10.2,
    "precip": 0.0,
@@ -24118,7 +24220,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.6,
    "min": 14.4,
    "precip": 0.0,
@@ -24128,7 +24230,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.5,
    "min": 13.4,
    "precip": 0.0,
@@ -24138,7 +24240,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.6,
    "min": 16.0,
    "precip": 22.0,
@@ -24148,7 +24250,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.1,
    "min": 12.4,
    "precip": 0.0,
@@ -24158,7 +24260,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.0,
    "min": 10.4,
    "precip": 6.0,
@@ -24168,7 +24270,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.2,
    "min": 13.7,
    "precip": 1.5,
@@ -24178,7 +24280,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.4,
    "min": 9.1,
    "precip": 0.0,
@@ -24188,7 +24290,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.3,
    "min": 7.6,
    "precip": 0.0,
@@ -24198,7 +24300,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.4,
    "min": 6.4,
    "precip": 0.0,
@@ -24208,7 +24310,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.5,
    "min": 5.6,
    "precip": 0.0,
@@ -24218,7 +24320,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.0,
    "min": 4.9,
    "precip": 0.0,
@@ -24228,7 +24330,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.6,
    "min": 7.7,
    "precip": 16.5,
@@ -24238,7 +24340,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.0,
    "min": 5.4,
    "precip": 0.0,
@@ -24248,7 +24350,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.1,
    "min": 6.0,
    "precip": 0.0,
@@ -24258,7 +24360,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.3,
    "min": 9.8,
    "precip": 0.0,
@@ -24268,7 +24370,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.3,
    "min": 8.7,
    "precip": 2.0,
@@ -24278,7 +24380,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 12.1,
    "min": 7.5,
    "precip": 0.0,
@@ -24288,7 +24390,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.5,
    "min": 5.3,
    "precip": 0.0,
@@ -24298,7 +24400,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.0,
    "min": 9.5,
    "precip": 0.0,
@@ -24308,7 +24410,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.5,
    "min": 11.4,
    "precip": 0.0,
@@ -24318,7 +24420,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 13.3,
    "precip": 11.5,
@@ -24328,7 +24430,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.1,
    "min": 9.7,
    "precip": 0.0,
@@ -24338,7 +24440,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.5,
    "min": 8.7,
    "precip": 0.0,
@@ -24348,7 +24450,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.0,
    "min": 15.9,
    "precip": 45.5,
@@ -24358,7 +24460,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 16.6,
    "precip": 5.0,
@@ -24368,13 +24470,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.2,
    "min": 17.2,
    "precip": 2.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 2.7,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 17.3,
+   "min": 13.5,
+   "precip": 2.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=2026&month=12&day=&view="
   }
  },
@@ -26210,7 +26322,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=10&day=&view="
   },
   "2026-11-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.8,
    "min": 10.5,
    "precip": 0.5,
@@ -26220,7 +26332,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.1,
    "min": 13.3,
    "precip": 12.0,
@@ -26230,7 +26342,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 18.8,
    "min": 11.3,
    "precip": 3.5,
@@ -26240,7 +26352,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 9.8,
    "precip": 5.5,
@@ -26250,7 +26362,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.5,
    "min": 12.8,
    "precip": 4.0,
@@ -26260,7 +26372,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.1,
    "min": 11.9,
    "precip": 26.5,
@@ -26270,7 +26382,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.2,
    "min": 9.6,
    "precip": 5.5,
@@ -26280,7 +26392,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.8,
    "min": 8.2,
    "precip": 1.5,
@@ -26290,7 +26402,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-09": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.3,
    "min": 9.9,
    "precip": 1.0,
@@ -26300,7 +26412,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-10": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 10.7,
    "min": 8.6,
    "precip": 0.5,
@@ -26315,7 +26427,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-11": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.5,
    "min": 11.4,
    "precip": 0.0,
@@ -26330,7 +26442,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-12": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 9.9,
    "precip": 0.0,
@@ -26342,7 +26454,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-13": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 22.1,
    "min": 9.0,
    "precip": 0.0,
@@ -26352,7 +26464,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-14": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.7,
    "min": 11.7,
    "precip": 0.0,
@@ -26362,7 +26474,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-15": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.6,
    "min": 13.7,
    "precip": 33.0,
@@ -26372,7 +26484,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-16": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 9.8,
    "precip": 0.0,
@@ -26382,7 +26494,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-17": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.8,
    "min": 9.2,
    "precip": 20.5,
@@ -26392,7 +26504,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-18": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.5,
    "min": 11.8,
    "precip": 30.0,
@@ -26402,7 +26514,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-19": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.3,
    "min": 6.8,
    "precip": 11.5,
@@ -26412,7 +26524,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-20": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 11.1,
    "min": 5.1,
    "precip": 8.5,
@@ -26422,7 +26534,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-21": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.9,
    "min": 3.7,
    "precip": 26.0,
@@ -26432,7 +26544,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-22": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.6,
    "min": 4.1,
    "precip": 3.5,
@@ -26442,7 +26554,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-23": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 14.0,
    "min": 3.9,
    "precip": 0.0,
@@ -26452,7 +26564,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-24": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.0,
    "min": 7.1,
    "precip": 25.0,
@@ -26462,7 +26574,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-25": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 8.6,
    "min": 4.3,
    "precip": 19.5,
@@ -26472,7 +26584,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-26": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.7,
    "min": 8.1,
    "precip": 0.0,
@@ -26482,7 +26594,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-27": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 21.9,
    "min": 6.9,
    "precip": 1.5,
@@ -26492,7 +26604,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-28": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.0,
    "min": 8.4,
    "precip": 28.0,
@@ -26502,7 +26614,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-29": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 9.4,
    "min": 3.6,
    "precip": 34.5,
@@ -26512,7 +26624,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-11-30": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.5,
    "min": 4.9,
    "precip": 0.0,
@@ -26522,7 +26634,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=11&day=&view="
   },
   "2026-12-01": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.1,
    "min": 11.2,
    "precip": 0.0,
@@ -26532,7 +26644,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-02": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 17.7,
    "min": 9.3,
    "precip": 0.0,
@@ -26542,7 +26654,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-03": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.4,
    "min": 8.0,
    "precip": 19.5,
@@ -26552,7 +26664,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-04": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 13.3,
    "min": 6.4,
    "precip": 0.0,
@@ -26562,7 +26674,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-05": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 19.4,
    "min": 6.8,
    "precip": 2.5,
@@ -26572,7 +26684,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-06": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 20.9,
    "min": 12.9,
    "precip": 24.5,
@@ -26582,7 +26694,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-07": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 16.3,
    "min": 13.0,
    "precip": 4.5,
@@ -26592,13 +26704,23 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   },
   "2026-12-08": {
-   "fetched_at": "2026-12-09T06:31:59+09:00",
+   "fetched_at": "2026-12-10T06:46:02+09:00",
    "max": 15.2,
    "min": 10.9,
    "precip": 21.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 0.4,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
+  },
+  "2026-12-09": {
+   "fetched_at": "2026-12-10T06:46:02+09:00",
+   "max": 11.4,
+   "min": 9.0,
+   "precip": 2.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 0.0,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=56&block_no=47605&year=2026&month=12&day=&view="
   }
  }
