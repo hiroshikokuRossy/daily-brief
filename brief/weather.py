@@ -107,10 +107,15 @@ def parse_forecast(js, pt, today: dt.date):
                     cand.setdefault(d, {})[kind] = float(v)
             for d, c in cand.items():
                 mx, mn = c.get("max"), c.get("min")
-                # 朝・昼の発表では今日の最低気温が入らず最高と同じ値が重複する → 最低は「－」
-                if mx is not None and mn is not None and mx == mn:
+                # 朝(5時)・昼(11時)の発表では、今日の0時の欄は最低気温ではない（最高と同じ値か、別の値が入る）
+                # → 今日の最低気温は常に「－」
+                if d == today and report_dt is not None and report_dt.hour < 17 and mn is not None:
                     mn = None
-                    notes.append(f"{d} 最低気温は最高と重複のため－")
+                    notes.append(f"{d} 朝・昼の発表のため今日の最低気温は－")
+                # 念のため：最高と同じ値・最高より高い値は最低として扱わない
+                elif mx is not None and mn is not None and mn >= mx:
+                    mn = None
+                    notes.append(f"{d} 最低気温が最高以上のため－")
                 if mx is not None:
                     days[d]["max"], days[d]["max_src"] = mx, "府県天気予報"
                 if mn is not None:
