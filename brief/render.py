@@ -4,7 +4,7 @@ import unicodedata
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks, econ, weekly, market, charts, longrange
+from . import weather, stocks, econ, weekly, market, charts, longrange, trial_map
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -557,4 +557,5 @@ def build():
     out = ROOT / "docs" / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
+    trial_map.build()  # 試作：天気マップ（docs/trial.html）
     return out
