@@ -4,7 +4,7 @@ import unicodedata
 from html import escape
 
 from .common import ROOT, DASH, now_jst
-from . import weather, stocks, econ, weekly, market, charts, longrange, trial_map
+from . import weather, stocks, econ, weekly, market, charts, longrange, rainmap
 
 CSS = """
 :root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--sub:#5f6b64;--line:#e2e6e3;--up:#c0392b;--down:#1f6fb2;--head:#eef2ee}
@@ -541,7 +541,7 @@ def build():
     if errs:
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
-    body = (weather_section(rec, cfg["regions"]) + ota_section(mv) + charts.market_section()
+    body = (weather_section(rec, cfg["regions"]) + (rainmap.section(rec["points"]) if rec else "") + ota_section(mv) + charts.market_section()
             + weekly_section(rec, cfg["regions"]) + charts.section() + longrange_section(lr)
             + market_section(srec) + weekly_stock_section(wrec) + weekly_items_section(wkrec)
             + monthly_section(mrec, cfg["regions"]) + econ_section(erec) + err_html)
@@ -549,13 +549,13 @@ def build():
     html = f"""<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>日次ブリーフ</title><style>{CSS}{charts.CSS}</style></head><body>
+<title>日次ブリーフ</title>{rainmap.LEAFLET_CSS}<style>{CSS}{charts.CSS}{rainmap.CSS}</style></head><body>
 <header><h1>日次ブリーフ</h1><div class="date">{date}　（画面作成 {short_time(now.isoformat())}）</div></header>
 {body}
 <script>{charts.JS}</script>
+{rainmap.LEAFLET_JS}<script>{rainmap.JS}</script>
 </body></html>"""
     out = ROOT / "docs" / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
-    trial_map.build()  # 試作：天気マップ（docs/trial.html）
     return out
