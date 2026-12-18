@@ -34,6 +34,8 @@ ITEMS = [
     ("生しいたけ", "菌床しいたけ", "きのこ", True),
 ]
 GROUPS = ["いも・根菜", "葉物", "果菜", "きのこ"]
+# 相場表の「市況」記号
+TREND = {"○": "強い", "○＃": "強保合", "＃": "保合", "△＃": "弱保合", "△": "弱い"}
 
 _UNIT = re.compile(r"^[\d０-９.．]+(Ｋｇ|ｋｇ|ｇ|Kg|kg|g|ｋg|Ｋg)$")
 _PRICE = re.compile(r"^([\d,]+|-)$")
@@ -165,11 +167,20 @@ def view():
                     return None
                 q = o["mid"] if kind == "中値" else o["high"]
                 return _pct(p, q)
-            out_rows.append({**r, "price": p, "kind": kind,
+            # 同じ値が何開市日続いているか（今日を含む）
+            same = 0
+            for h in reversed(hist):
+                o = lookup(h, src, _key(r))
+                q = (o["mid"] if kind == "中値" else o["high"]) if o else None
+                if q != p:
+                    break
+                same += 1
+            out_rows.append({**r, "price": p, "kind": kind, "same_days": same, "same_since_start": same >= len(hist),
+                             "trend_label": TREND.get(r.get("trend") or "", None),
                              "dod": comp(prev), "wow": comp(wk), "yoy": comp(yr)})
         items.append({"label": label, "src_name": src, "group": group, "focus": focus, "rows": out_rows})
     return {"date": cur["date"], "prev_date": prev["date"] if prev else None,
             "week_date": wk["date"] if wk else None, "year_date": yr["date"] if yr else None,
             "trend_overall": cur.get("trend_overall"), "total_tons": cur.get("total_tons"),
-            "items": items, "groups": GROUPS, "src": cur["src"], "fetched_at": cur["fetched_at"],
+            "items": items, "groups": GROUPS, "market_days": len(hist), "src": cur["src"], "fetched_at": cur["fetched_at"],
             "errors": cur.get("errors") or []}

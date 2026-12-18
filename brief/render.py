@@ -417,6 +417,22 @@ def usda_section(u, fetched_at):
     return "".join(out)
 
 
+def ota_cmp(r):
+    """前日比（上段）と先週比（下段）。前日と同じ値なら「同値◯日」、先週と同じなら「±0」"""
+    def one(v, is_dod):
+        if v is None:
+            return DASH
+        if v == 0:
+            if is_dod:
+                n = r.get("same_days") or 0
+                if n < 2:
+                    return "±0"
+                return f'<small>同値{n}日{"〜" if r.get("same_since_start") else ""}</small>'
+            return "±0"
+        return f'<span class="{cls_diff(v)}">{v:+.1f}%</span>'
+    return f"<td>{one(r['dod'], True)}<br>{one(r['wow'], False)}</td>"
+
+
 def ota_section(v):
     if not v:
         return ""
@@ -437,12 +453,18 @@ def ota_section(v):
                 name = f'{star}{escape(it["label"])}' if i == 0 else ""
                 sub = unicodedata.normalize("NFKC", f'{r["area"]} {r["unit"]} {r["grade"]}')
                 mark = "<small>（中値）</small>" if r["kind"] == "中値" else ""
+                tl = r.get("trend_label")
+                if tl:
+                    tc = "up" if tl.startswith("強") else ("down" if tl.startswith("弱") else "")
+                    mark += f'<br><small class="{tc}">{escape(r["trend"])}{tl}</small>'
                 out.append(f'<tr><td class="l pt">{name}<small>{escape(sub)}</small></td>'
                            f'<td>{price(r["price"])}{mark}</td>'
-                           f'{two_pct(r["dod"], r["wow"])}{two_pct(r["yoy"], None) if r["yoy"] is not None else f"<td>{DASH}</td>"}</tr>')
+                           f'{ota_cmp(r)}{two_pct(r["yoy"], None) if r["yoy"] is not None else f"<td>{DASH}</td>"}</tr>')
     cmp = (f'前日比は{md(v["prev_date"])}、先週比は{md(v["week_date"])}、前年同期比は前年の同じ曜日の相場表との比較'
            f'（同じ産地・規格。履歴がない間は「{DASH}」）。')
-    out.append(f'</table><div class="src">値段は高値（相場表で中値が空欄の品目が多いため）。中値があるものは中値を「（中値）」と表示。{cmp}<br>'
+    out.append(f'</table><div class="src">市況記号（東京青果の相場表どおり）：○強い　○＃強保合い　＃保合い　△＃弱保合い　△弱い。'
+               f'「同値◯日」は同じ値段が続いている開市日数（「〜」は記録開始の12/3から変わっていない）。高値は税抜き100〜200円刻みのため動きにくい。<br>'
+               f'値段は高値（相場表で中値が空欄の品目が多いため）。中値があるものは中値を「（中値）」と表示。{cmp}<br>'
                f'出所：{escape(v["src"])}（本人の業務確認用。転載禁止の表示あり）／取得 {short_time(v["fetched_at"])}</div></section>')
     return "".join(out)
 
