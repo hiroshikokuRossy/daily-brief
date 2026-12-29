@@ -7,10 +7,14 @@
 """
 import json
 
-# 産地 → 気象庁の市町村コード（class20）
-TOWNS = {"三笠": "0122200", "花巻": "0320500", "宇都宮": "0920100", "久喜": "1123200", "柏": "1221700",
-         "かほく": "1720900", "いなべ": "2421400", "三木": "2821500", "安来": "3220600", "世羅": "3446200",
-         "あわ": "3620600", "九重": "4446100"}
+# 関東の業務拠点（仕入れ・首都圏センター納品）→ 気象庁の市区町村コード（class20）と府県予報区
+SITES = [("千葉", "千葉市", "1210000", "120000"), ("市川", "市川市", "1220300", "120000"),
+         ("常総", "常総市", "0821100", "080000"), ("三郷", "三郷市", "1123700", "110000"),
+         ("吉川", "吉川市", "1124300", "110000"), ("大田", "大田区", "1311100", "130000"),
+         ("浮島・川崎", "川崎市", "1413000", "140000"), ("板橋", "板橋区", "1311900", "130000"),
+         ("府中", "府中市", "1320600", "130000"), ("相模原", "相模原市東部", "1415012", "140000")]
+# 関東の気象情報の対象（全国、関東甲信地方、関東1都6県）
+INFO_AREAS = ["010000", "010300", "080000", "090000", "100000", "110000", "120000", "130000", "140000"]
 
 # 警報・注意報コード → (名称, レベル)。気象庁の警報ページのコード表による
 CODES = {
@@ -39,19 +43,31 @@ CSS = """
 .bdg small{opacity:.85}
 .anone{color:var(--sub);font-size:13px}
 .atime{font-size:12px;color:var(--sub);margin-bottom:4px}
+.h3{font-size:14px;margin:10px 0 4px}
+.ilist{list-style:none;margin:0;padding:0}
+.ilist li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5}
+.ilist .it{font-weight:700}.ilist .im{color:var(--sub);font-size:11px}
+.tag{display:inline-block;font-size:11px;border-radius:4px;padding:0 5px;margin-right:4px;background:var(--head);color:var(--fg)}
+.tag.hot{background:#ffd6d6;color:#8a0000}
+.typh{font-weight:700;color:#8a0000}
 """
 
 
-def section(points):
-    towns = [{"name": p["sanchi"], "point": p["point"], "office": p["office"], "code": TOWNS[p["sanchi"]]}
-             for p in points if p["sanchi"] in TOWNS]
-    return ('<section><h2>警報・注意報（産地の市町）</h2><div class="atime" id="atime">気象庁から読み込み中…</div>'
+def section():
+    towns = [{"name": n, "point": m, "office": o, "code": c} for n, m, c, o in SITES]
+    return ('<section><h2>関東の気象（業務拠点）</h2>'
+            '<div class="atime" id="ityph"></div>'
+            '<h3 class="h3">警報・注意報</h3><div class="atime" id="atime">気象庁から読み込み中…</div>'
             '<ul class="alist" id="alist"></ul>'
+            '<h3 class="h3">気象情報（台風・線状降水帯・大雪など）</h3><ul class="ilist" id="ilist"><li class="anone">読み込み中…</li></ul>'
             '<div class="src">ページを開いた時点の最新を気象庁から読み込み。'
-            '色：黄＝注意報（レベル2）、赤＝警報（レベル3）、紫＝危険警報（レベル4）、黒＝特別警報（レベル5）。'
-            '（ ）内は特に注意する事項（路面凍結、降雪による交通障害など）。<br>出所：気象庁 警報・注意報</div></section>'
+            '警報の色：黄＝注意報（レベル2）、赤＝警報（レベル3）、紫＝危険警報（レベル4）、黒＝特別警報（レベル5）。'
+            '（ ）内は特に注意する事項（路面凍結、降雪による交通障害など）。浮島は川崎市、相模原は相模原市東部の発表。<br>'
+            '気象情報は、全国・関東甲信地方・関東1都6県の気象解説情報と気象防災速報のうち、直近3日以内に発表された有効なもの（同じ事象は最新の号のみ）。'
+            '<br>出所：気象庁 警報・注意報、気象情報、台風情報</div></section>'
             f'<script>var ALERT_TOWNS={json.dumps(towns, ensure_ascii=False)};'
-            f'var ALERT_CODES={json.dumps(CODES, ensure_ascii=False)};</script>')
+            f'var ALERT_CODES={json.dumps(CODES, ensure_ascii=False)};'
+            f'var INFO_AREAS={json.dumps(INFO_AREAS)};</script>')
 
 
 JS = r"""
@@ -93,5 +109,37 @@ JS = r"""
     var d=new Date(latest);
     document.getElementById('atime').textContent='最新の発表 '+new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(d)+'（開いた時点）';
   }).catch(function(e){document.getElementById('atime').textContent='警報・注意報を読み込めませんでした（'+e+'）';});
+
+  // 気象情報（全国・関東甲信・関東各都県）
+  var J='https://www.jma.go.jp/bosai/';
+  var fmt=function(s){return new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(s))};
+  var HOT=/台風|線状降水帯|大雪|大雨|暴風|記録的|顕著|竜巻/;
+  fetch(J+'information/data/r8/information.json').then(function(r){return r.json()}).then(function(all){
+    var now=new Date();
+    var since=new Date(now.getTime()-72*3600*1000);  // 直近3日以内の発表
+    var ok=all.filter(function(x){return INFO_AREAS.indexOf(x.areaCode)>=0 && x.infoType!=='取消' && (!x.valid || new Date(x.valid)>now)
+      && new Date(x.reportDatetime)>=since
+      && x.controlTitle.indexOf('潮位')<0});
+    var byEvent={}; ok.forEach(function(x){var k=x.eventId||x.jsonName; if(!byEvent[k]||byEvent[k].reportDatetime<x.reportDatetime) byEvent[k]=x;});
+    var items=Object.keys(byEvent).map(function(k){return byEvent[k]}).sort(function(a,b){return a.reportDatetime<b.reportDatetime?1:-1}).slice(0,10);
+    var ul=document.getElementById('ilist'); ul.innerHTML='';
+    if(!items.length){ul.innerHTML='<li class="anone">直近3日以内に発表された関東関係の気象情報はありません</li>';return;}
+    items.forEach(function(x){
+      var tags=(x.infoTag||[]).map(function(t){return t.condition}).filter(Boolean);
+      var li=document.createElement('li');
+      li.innerHTML='<div>'+tags.map(function(t){return '<span class="tag'+(HOT.test(t)?' hot':'')+'">'+t+'</span>'}).join('')+
+        '<span class="it">'+x.headTitle+'</span></div><div class="im">'+fmt(x.reportDatetime)+' 発表・第'+x.serial+'号</div><div class="ih"></div>';
+      ul.appendChild(li);
+      fetch(J+'information/data/r8/denbun/'+x.jsonName+'.json').then(function(r){return r.json()}).then(function(d){
+        li.querySelector('.ih').textContent=(d.headlineText||'').trim();}).catch(function(){});
+    });
+  }).catch(function(e){document.getElementById('ilist').innerHTML='<li class="anone">気象情報を読み込めませんでした</li>';});
+
+  // 台風
+  fetch(J+'typhoon/data/targetTc.json').then(function(r){return r.json()}).then(function(tc){
+    var el=document.getElementById('ityph');
+    if(!tc||!tc.length){el.textContent='台風：発生中の台風はありません';return;}
+    el.innerHTML='<span class="typh">台風：'+tc.map(function(t){return (t.typhoonNumber?'台風'+(+String(t.typhoonNumber).slice(-2))+'号':(t.tropicalCyclone||'熱帯低気圧'))+(t.name?'（'+t.name+'）':'')}).join('、')+' が発生中</span>';
+  }).catch(function(){});
 })();
 """

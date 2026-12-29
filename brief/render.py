@@ -541,7 +541,7 @@ def build():
     if errs:
         items = "".join(f"<li>{escape(e)}</li>" for e in errs)
         err_html = f'<section><details><summary class="err">取得エラー {len(errs)}件</summary><ul class="err">{items}</ul></details></section>'
-    body = ((alerts.section(rec["points"]) if rec else "") + weather_section(rec, cfg["regions"])
+    body = (alerts.section() + weather_section(rec, cfg["regions"])
             + (rainmap.section(rec["points"]) if rec else "") + ota_section(mv) + charts.market_section()
             + weekly_section(rec, cfg["regions"]) + charts.section() + longrange_section(lr)
             + market_section(srec) + weekly_stock_section(wrec) + weekly_items_section(wkrec)
