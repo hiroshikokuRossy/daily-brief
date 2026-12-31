@@ -118,7 +118,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 17.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -127,7 +127,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 32.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -136,7 +136,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 92.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -145,7 +145,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 143.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -154,7 +154,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 86.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -163,7 +163,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 320.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -172,7 +172,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 75.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -181,7 +181,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 164.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -190,7 +190,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 515.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -199,7 +199,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 35.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -208,12 +208,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 86.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 177.1,
    "temp": 11.9,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 119.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 117.3,
+   "temp": 8.2,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_a1.php?prec_no=43&block_no=0363&year=2026&month=&day=&view="
   }
  },
@@ -336,7 +345,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 1.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -345,7 +354,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 99.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -354,7 +363,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 88.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -363,7 +372,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 131.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -372,7 +381,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 128.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -381,7 +390,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 340.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -390,7 +399,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 77.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -399,7 +408,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 466.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -408,7 +417,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 771.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -417,7 +426,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 60.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -426,12 +435,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 165.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 164.0,
    "temp": 13.8,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 154.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 108.0,
+   "temp": 9.8,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=45&block_no=47682&year=2026&month=&day=&view="
   }
  },
@@ -554,7 +572,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 0.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -563,7 +581,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 65.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -572,7 +590,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 159.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -581,7 +599,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 246.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -590,7 +608,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 35.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -599,7 +617,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 541.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -608,7 +626,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 263.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -617,7 +635,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 8.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -626,7 +644,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 326.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -635,7 +653,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 92.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -644,12 +662,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 60.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 141.1,
    "temp": 14.6,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 264.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 95.1,
+   "temp": 12.2,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=83&block_no=47815&year=2026&month=&day=&view="
   }
  },
@@ -772,7 +799,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 1.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -781,7 +808,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 26.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -790,7 +817,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 80.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -799,7 +826,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 154.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -808,7 +835,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 94.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -817,7 +844,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 293.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -826,7 +853,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 149.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -835,7 +862,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 268.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -844,7 +871,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 416.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -853,7 +880,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 52.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -862,12 +889,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 90.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 186.8,
    "temp": 11.0,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 122.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 124.6,
+   "temp": 7.2,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=41&block_no=47615&year=2026&month=&day=&view="
   }
  },
@@ -990,7 +1026,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 9.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -999,7 +1035,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 79.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1008,7 +1044,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 118.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1017,7 +1053,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 246.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1026,7 +1062,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 79.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1035,7 +1071,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 474.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1044,7 +1080,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 129.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1053,7 +1089,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 32.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1062,7 +1098,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 196.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1071,7 +1107,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 150.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1080,12 +1116,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 113.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 140.0,
    "temp": 13.1,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 192.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 99.1,
+   "temp": 11.1,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=67&block_no=47765&year=2026&month=&day=&view="
   }
  },
@@ -1208,7 +1253,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 1.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1217,7 +1262,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 74.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1226,7 +1271,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 98.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1235,7 +1280,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 220.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1244,7 +1289,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 83.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1253,7 +1298,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 430.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1262,7 +1307,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 31.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1271,7 +1316,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 13.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1280,7 +1325,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 309.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1289,7 +1334,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 127.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1298,12 +1343,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 49.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 167.3,
    "temp": 14.0,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 125.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 115.3,
+   "temp": 11.9,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=71&block_no=47895&year=2026&month=&day=&view="
   }
  },
@@ -1426,7 +1480,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 183.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1435,7 +1489,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 93.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1444,7 +1498,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 54.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1453,7 +1507,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 27.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1462,7 +1516,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 82.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1471,7 +1525,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 119.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1480,7 +1534,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 114.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1489,7 +1543,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 63.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1498,7 +1552,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 82.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1507,7 +1561,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 90.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1516,12 +1570,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 128.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 91.8,
    "temp": 4.2,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 146.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 58.2,
+   "temp": -1.8,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=14&block_no=47412&year=2026&month=&day=&view="
   }
  },
@@ -1644,7 +1707,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 110.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1653,7 +1716,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 106.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1662,7 +1725,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 125.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1671,7 +1734,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 118.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1680,7 +1743,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 72.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1689,7 +1752,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 144.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1698,7 +1761,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 73.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1707,7 +1770,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 168.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1716,7 +1779,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 97.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1725,7 +1788,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 204.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1734,12 +1797,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 180.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 84.4,
    "temp": 12.3,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 251.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 70.5,
+   "temp": 9.9,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=68&block_no=47741&year=2026&month=&day=&view="
   }
  },
@@ -1862,7 +1934,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 0.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1871,7 +1943,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 36.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1880,7 +1952,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 105.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1889,7 +1961,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 191.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1898,7 +1970,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 91.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1907,7 +1979,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 526.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1916,7 +1988,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 198.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1925,7 +1997,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 69.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1934,7 +2006,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 330.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1943,7 +2015,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 153.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -1952,12 +2024,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 39.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 160.8,
    "temp": 13.2,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 106.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 122.0,
+   "temp": 11.1,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=53&block_no=47651&year=2026&month=&day=&view="
   }
  },
@@ -2080,7 +2161,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 79.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2089,7 +2170,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 9.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2098,7 +2179,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 70.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2107,7 +2188,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 118.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2116,7 +2197,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 94.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2125,7 +2206,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 131.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2134,7 +2215,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 173.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2143,7 +2224,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 275.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2152,7 +2233,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 185.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2161,7 +2242,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 119.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2170,12 +2251,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 110.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 82.6,
    "temp": 6.2,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 100.0,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 94.6,
+   "temp": 1.6,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=33&block_no=47584&year=2026&month=&day=&view="
   }
  },
@@ -2298,7 +2388,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 0.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2307,7 +2397,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 42.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2316,7 +2406,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 64.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2325,7 +2415,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 189.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2334,7 +2424,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 93.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2343,7 +2433,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 370.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2352,7 +2442,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 133.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2361,7 +2451,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 34.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2370,7 +2460,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 211.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2379,7 +2469,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 152.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2388,12 +2478,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 56.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 154.4,
    "temp": 14.0,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 130.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 104.4,
+   "temp": 11.8,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=63&block_no=47770&year=2026&month=&day=&view="
   }
  },
@@ -2516,7 +2615,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2025&month=&day=&view="
   },
   "2026-01": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 337.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2525,7 +2624,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-02": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 117.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2534,7 +2633,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-03": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 121.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2543,7 +2642,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-04": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 101.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2552,7 +2651,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-05": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 148.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2561,7 +2660,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-06": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 156.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2570,7 +2669,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-07": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 198.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2579,7 +2678,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-08": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 239.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2588,7 +2687,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-09": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 257.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2597,7 +2696,7 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-10": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 290.5,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
@@ -2606,12 +2705,21 @@
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   },
   "2026-11": {
-   "fetched_at": "2026-12-03T22:26:47+09:00",
+   "fetched_at": "2027-01-01T06:17:16+09:00",
    "precip": 302.0,
    "ref": [],
    "src": "気象庁 過去の気象データ（日別値）",
    "sun": 100.1,
    "temp": 12.3,
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
+  },
+  "2026-12": {
+   "fetched_at": "2027-01-01T06:17:16+09:00",
+   "precip": 277.5,
+   "ref": [],
+   "src": "気象庁 過去の気象データ（日別値）",
+   "sun": 64.2,
+   "temp": 9.3,
    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=56&block_no=47605&year=2026&month=&day=&view="
   }
  }
